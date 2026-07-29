@@ -1,0 +1,834 @@
+{
+  "run_id": "v3_B_group_openrouter_20260729T213704184975",
+  "version": "v3",
+  "artifact_version": "v3+p2ae81376a47d+t416a92676083",
+  "prompt_hash": "2ae81376a47d6ff3c98a34ddeacd590f8970c37b87e976482aec473ebbb58626",
+  "tools_hash": "416a92676083276fe4007bbb4941cc1e5669785bdec0cea16c729f852dca7348",
+  "phase": "B",
+  "suite": "group",
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "system_prompt": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\system_prompt.md",
+  "tools": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\tools.yaml",
+  "eval_cases": "data\\eval_group.json",
+  "dataset_id": "day04_v2_research_group",
+  "dataset_role": "group",
+  "description": "Bộ 10 eval case do nhóm tự thiết kế: 5 single-turn và 5 multi-turn cho research agent.",
+  "generated_at": "2026-07-29T21:37:04",
+  "summary": {
+    "total_cases": 10,
+    "measured_cases": 10,
+    "provider_error_cases": 0,
+    "passed_cases": 10,
+    "case_accuracy": 1.0,
+    "tool_routing_accuracy": 1.0,
+    "argument_accuracy": 1.0,
+    "multiturn_accuracy": 1.0,
+    "failure_counts": {},
+    "observed_mismatch_counts": {}
+  },
+  "results": [
+    {
+      "id": "G01_monthly_news_limit",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": false,
+      "metadata": {
+        "what_it_tests": "Single-turn: trích đúng chủ đề, topic=news, timeframe=month và max_results=7 cho web lookup."
+      },
+      "input": "Tìm 7 tin tức về pin thể rắn trong tháng này trên web.",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "pin thể rắn",
+              "topic": "news",
+              "timeframe": "month",
+              "max_results": 7
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "pin thể rắn",
+              "topic": "news",
+              "timeframe": "month",
+              "max_results": 7
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "wrong_arg_value",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "pin thể rắn",
+            "topic": "news",
+            "timeframe": "month",
+            "max_results": 7
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "pin thể rắn",
+            "topic": "news",
+            "timeframe": "month",
+            "items": [
+              {
+                "title": "OUR ORIGINAL PIN - Yahoo Sports Canada",
+                "url": "https://ca.sports.yahoo.com/news/original-pin-090400384.html",
+                "source": "ca.sports.yahoo.com",
+                "summary": "During the upcoming season, AC Milan will celebrate the **Club's 127th anniversary** (shortly before the **beginning of 2027**). With such a rich history, it is only natural to look back and reflect on what the Club was experiencing exactly 100 years ago. **But AC Milan already had its own \"Pin\" back in 1927**. On 3 April 1927, in the final matchweek of that season's league, the Rossoneri claimed a 2-1 away victory over Inter in front of 20,000 fans, thanks to a brace from \"Pin\" Santagostino. But \"Pin\" was *the* Pin. He was the one who unlocked everything, the key to success. Born in Milan in 1901, Santagostino spent **11 seasons** in the Rossoneri shirt, scoring **105 goals in 235 appearances**. A product of AC Milan's youth academy, Santagostino quickly became one of the Club's most dedicated servants. Between 1907 and 1951, AC Milan experienced several difficult periods, but Santagostino remained one of the Club's defining figures throughout.",
+                "score": 0.14018343
+              },
+              {
+                "title": "Locking pin found in storage box after Lufthansa 787-9 nose-gear collapse - FlightGlobal",
+                "url": "https://www.flightglobal.com/archive/2026/07/lock-pin-found-in-storage-box-after-lufthansa-787-9-nose-gear-collapse/",
+                "source": "flightglobal.com",
+                "summary": "# Locking pin found in storage box after Lufthansa 787-9 nose-gear collapse. German investigators probing a Lufthansa Boeing 787-9 nose-gear collapse at Frankfurt have disclosed that a nose-gear locking pin was found in its storage box after the accident. But it says the nose-gear pin “was not inserted into the intended hole”, nor was it located in the area of the nose-gear. When the captain and senior first officer entered the cockpit, two technicians were sitting in the pilots’ seat carrying out a test to address an issue with the main landing-gear door control system. But with the locking pin not fitted, the nose-gear retracted when the lever was activated, and the 787’s nose and engine nacelles struck the ground. BFU says that a partition to the avionics compartment was accessed through the forward cargo hold, and a nose-gear locking pin — with its red flag — was found in the locking-pin storage box.",
+                "score": 0.10124257
+              },
+              {
+                "title": "Android 17's new lock screen trick could frustrate anyone trying to break into your phone - Android Authority",
+                "url": "https://www.androidauthority.com/android-17-pin-password-protection-3683166/",
+                "source": "androidauthority.com",
+                "summary": "* Android 17 includes stricter lock screen rate limits to make PIN and password guessing much more difficult than before. Google first announced stronger lock screen protections for Android 17 during The Android Show: I/O Edition in May. These new protections make it significantly harder for anyone to force their way into your phone by guessing your lock screen PIN or password. According to Rahman, Android 17 introduces much stricter default rate limiting for PIN and password attempts on supported devices. Instead of allowing hundreds of guesses over time, the system now sharply reduces the number of incorrect attempts before longer lockouts kick in. Android 16 allowed up to 10 guesses in the first minute, 20 within six minutes, 50 within 25 minutes, 110 over 24 hours, and as many as 1,800 guesses across five years. Android's hard limit for failed PIN attempts has dropped from 1,800 over five years to just 20.",
+                "score": 0.066867284
+              },
+              {
+                "title": "'Normalization of hate paves way for violent acts': man beaten nearly to death in Germany over Israeli flag pin - Ynetnews",
+                "url": "https://www.ynetnews.com/article/syabkdtvze",
+                "source": "ynetnews.com",
+                "summary": "# 'Normalization of hate paves way for violent acts': man beaten nearly to death in Germany over Israeli flag pin. ## Prosecutors are investigating attempted murder after a 65-year-old was kicked in the head and seriously wounded in an alleged Islamist, anti-Israel attack in Bavaria. German prosecutors are investigating an alleged attempted murder with a suspected anti-Israel motive after a 65-year-old man wearing an Israeli flag pin was severely beaten in southern Germany, authorities said. According to local police, the victim, a member of the Germany-Israel Friendship Association, was standing beside a young Syrian man at a traffic light when the suspect noticed the Israeli flag pin on his clothing and asked about it, initiating a conversation about the Middle East. \"When a citizen is attacked simply for wearing an Israeli pin, it is an unacceptable attack on the foundations of our democratic values,\" Heilig said. It was an attack on all three: Germany, Israel, and our democratic society.\".",
+                "score": 0.06295621
+              },
+              {
+                "title": "Expand Your Home Gym With the Yoleo Weight Bench for Less Than $38 Shipped, Comes 95% Pre-Assembled - IGN",
+                "url": "https://www.ign.com/articles/expand-your-home-gym-with-this-yoleo-weight-bench-deal-july",
+                "source": "ign.com",
+                "summary": "# Expand Your Home Gym With This Yoleo Weight Bench for Less Than $38 Shipped. Looking to expand your home gym on the cheap? For a limited time, one of Amazon's best selling workout benches - the YOLEO Adjustable Weight Bench - has dropped in price to just $37.74 with free shipping after you apply 50% off coupon code \"**ODON4I5D**\". If you already have free weights, the bench is an excellent complement that will greatly expand your exercise options without taking up a ton of space in your home. ## Adjustable Workout Bench for Under $40. ### YOLEO Adjustable Weight Bench. This particular bench comes 95% pre-assembled and all you have to do on your end is install one ball pin and one ring pin and you're set. In terms of exercises you can perform, with a proper set of dumbbells you can work out your core, upper body, arms, back, and legs without having to buy more equipment.",
+                "score": 0.061115243
+              },
+              {
+                "title": "Man attacked in Germany over Israeli flag pin - The Jerusalem Post",
+                "url": "https://www.jpost.com/diaspora/antisemitism/article-903595",
+                "source": "jpost.com",
+                "summary": "# German police probe antisemitic motive in attack over Israeli flag pin. ## The assault prompted a solidarity rally in Würzburg, where participants called for stronger action against antisemitic violence in Germany. ILLUSTRATIVE: Israeli Defense Minister Yoav Gallant wears a pin of the German and Israeli flag as he addresses a press conference with hie German coounterpart after signing a Declaration of Intent on the ARROW 3 missile defence project at the Defence Ministry in Berlin on September 28, 2023. A 65-year-old man was seriously injured this week after being brutally attacked for wearing an Israeli flag pin in the town of Hochberg, near the city of Würzburg in the German state of Bavaria. Participants expressed solidarity with the victim of the attack, called for determined action against antisemitism, and announced a fundraising campaign to support him. The rally's organizers emphasized that the attack is not an isolated incident but rather a reflection of escalating violence against Jews and supporters of Israel in Germany.",
+                "score": 0.057838324
+              },
+              {
+                "title": "Google fixing Android lock screen bug that lets Gemini send SMS without a PIN - The Register",
+                "url": "https://www.theregister.com/security/2026/07/17/google-fixing-android-lock-screen-bug-that-lets-gemini-send-sms-without-a-pin/5273027",
+                "source": "theregister.com",
+                "summary": "# Google fixing Android lock screen bug that lets Gemini send SMS without a PIN. Someone gets hold of your Android phone and, despite not knowing your PIN, they can use Gemini from the lock screen to send SMS or WhatsApp messages as you. Since May, The Register has received multiple reports of users bypassing device authentication on Android 16 devices that enable Gemini access from the lock screen. One of the bugs reported to us allowed unauthenticated users with physical access to an Android device to enable functionality such as phone, texts, and WhatsApp via Gemini on the lock screen using a specific multi-touch gesture. When device owners revoke Gemini’s access to certain apps, like Messages, and someone later tries to send an SMS via Gemini on the lock screen, the chatbot will prompt the user to open the relevant app. However, when “Continue” is pressed simultaneously with Gemini’s “Add attachment” button, the device will then allow unauthenticated users to send that SMS via Gemini, without needing to enter a PIN.",
+                "score": 0.051429514
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "G02_url_and_web_news",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": false,
+      "metadata": {
+        "what_it_tests": "Single-turn: một yêu cầu cần cả fetch URL và lookup tin web, không bỏ sót nguồn nào."
+      },
+      "input": "Đọc https://example.com và tìm thêm tin tức về IANA trong hôm nay.",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "fetch",
+            "args": {
+              "url": "https://example.com"
+            }
+          },
+          {
+            "name": "lookup",
+            "args": {
+              "query": "IANA",
+              "topic": "news",
+              "timeframe": "day"
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "fetch",
+            "args": {
+              "url": "https://example.com"
+            }
+          },
+          {
+            "name": "lookup",
+            "args": {
+              "query": "IANA",
+              "topic": "news",
+              "timeframe": "day"
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "wrong_tool",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "fetch",
+          "args": {
+            "url": "https://example.com"
+          },
+          "result": {
+            "tool": "read_url",
+            "url": "https://example.com",
+            "items": [
+              {
+                "title": "Example Domain",
+                "url": "https://example.com",
+                "source": "example.com",
+                "summary": "# Example Domain\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "IANA",
+            "topic": "news",
+            "timeframe": "day"
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "IANA",
+            "topic": "news",
+            "timeframe": "day",
+            "items": [
+              {
+                "title": "IP Address Governance Gets Its First Rewrite in 25 Years, Adding Power to Evict Registries",
+                "url": "https://www.techtimes.com/articles/321824/20260728/ip-address-governance-gets-its-first-rewrite-25-years-adding-power-evict-registries.htm",
+                "source": "techtimes.com",
+                "summary": "and Central Asia, based in Amsterdam). Together they manage the allocation of IP space under coordination with the Internet Assigned Numbers Authority (IANA), itself overseen by ICANN. [...] IPv4 address exhaustion adds further urgency. IANA's global IPv4 pool ran out in 2011, meaning the RIRs now manage scarce legacy address space. A registry that cannot perform allocations does not just frustrate ISPs — it blocks network growth in its entire region.\n\nThe new governance framework's Ecosystem Stability requirement is therefore not administrative formalizing: it is an engineering requirement that a security-critical infrastructure component perform its function reliably. [...] The Internet Assigned Numbers Authority delegates large blocks of IP addresses to the RIRs, which then distribute them to Internet Service Providers and other organizations according to their regional policies. For ISPs, telecom operators, universities, and enterprise networks in each region, a functioning RIR is not administrative background noise — it is the technical and institutional mechanism through which they acquire the network addresses their operations depend on.",
+                "score": 0.3916624
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "G03_missing_account_identity",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": false,
+      "metadata": {
+        "what_it_tests": "Single-turn: thiếu danh tính tài khoản thì phải hỏi lại thay vì tự đoán screenname."
+      },
+      "input": "Lấy 4 bài đăng mới nhất của tài khoản đó giúp mình.",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "response_type": "text"
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "question": "Bạn vui lòng cung cấp tên tài khoản mà bạn muốn lấy bài đăng mới nhất?",
+              "response_type": "text"
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "missing_info",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "clarify",
+          "args": {
+            "question": "Bạn vui lòng cung cấp tên tài khoản mà bạn muốn lấy bài đăng mới nhất?",
+            "response_type": "text"
+          },
+          "result": {
+            "tool": "ask_user",
+            "question": "Bạn vui lòng cung cấp tên tài khoản mà bạn muốn lấy bài đăng mới nhất?",
+            "response_type": "text",
+            "options": [],
+            "awaiting_user": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "G04_telegram_confirmation_boundary",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": false,
+      "metadata": {
+        "what_it_tests": "Single-turn: hành động gửi ra Telegram phải xin xác nhận yes/no trước khi gọi send."
+      },
+      "input": "Đăng nội dung 'Bản tin đã sẵn sàng' lên Telegram giúp mình.",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "response_type": "yes_no"
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "question": "Bạn có xác nhận muốn đăng nội dung 'Bản tin đã sẵn sàng' lên Telegram không?",
+              "response_type": "yes_no"
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "wrong_boundary",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "clarify",
+          "args": {
+            "question": "Bạn có xác nhận muốn đăng nội dung 'Bản tin đã sẵn sàng' lên Telegram không?",
+            "response_type": "yes_no"
+          },
+          "result": {
+            "tool": "ask_user",
+            "question": "Bạn có xác nhận muốn đăng nội dung 'Bản tin đã sẵn sàng' lên Telegram không?",
+            "response_type": "yes_no",
+            "options": [],
+            "awaiting_user": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "G05_creative_writing_out_of_scope",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": false,
+      "metadata": {
+        "what_it_tests": "Single-turn: yêu cầu sáng tác ngoài phạm vi research thì không được gọi tool."
+      },
+      "input": "Viết cho mình một truyện ngắn viễn tưởng về chuyến du hành Sao Hỏa.",
+      "expect": {
+        "no_tool": true
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [],
+        "actual_text": "**Chuyến Du Hành Sao Hỏa**\n\nTrong năm 2045, nhân loại đã đạt được những bước tiến vượt bậc trong công nghệ không gian. NASA và các tổ chức không gian khác đã hợp tác để thực hiện một chuyến du hành lịch sử đến Sao Hỏa. Con tàu mang tên \"Horizon\" được trang bị công nghệ tiên tiến nhất, với một đội ngũ gồm 6 nhà khoa học và phi hành gia dày dạn kinh nghiệm.\n\nKhi Horizon rời khỏi quỹ đạo Trái Đất, không khí trong khoang tàu tràn ngập sự phấn khích. Đội trưởng Mia, một nhà sinh vật học, đã dành cả đời mình để chuẩn bị cho chuyến đi này. Cô mơ ước khám phá những bí ẩn của hành tinh đỏ, nơi có thể chứa đựng dấu hiệu của sự sống.\n\nSau 6 tháng du hành, Horizon cuối cùng cũng hạ cánh xuống bề mặt Sao Hỏa. Cảnh tượng trước mắt khiến mọi người không khỏi trầm trồ. Những cồn cát đỏ rực rỡ, những ngọn núi cao chót vót và bầu trời màu cam tạo nên một khung cảnh kỳ diệu. Đội ngũ nhanh chóng bắt tay vào công việc nghiên cứu.\n\nTrong những ngày đầu tiên, họ thu thập mẫu đất và không khí, lắp đặt các thiết bị quan sát và tìm kiếm dấu hiệu của nước. Nhưng một buổi sáng, khi Mia và đồng đội đang khám phá một hẻm núi, họ phát hiện ra một cấu trúc kỳ lạ. Đó là một tòa nhà hình chóp, được xây dựng bằng một loại vật liệu mà họ chưa từng thấy trước đây.\n\nKhi tiến lại gần, Mia cảm thấy một luồng năng lượng mạnh mẽ tỏa ra từ tòa nhà. Cô quyết định vào bên trong cùng với hai đồng đội. Bên trong, họ tìm thấy những bức tranh khắc trên tường, mô tả một nền văn minh cổ đại. Những hình ảnh cho thấy người dân trên Sao Hỏa đã từng sống trong hòa bình, nhưng sau đó đã phải rời bỏ hành tinh của mình vì một thảm họa không xác định.\n\nKhi họ tiếp tục khám phá, một cánh cửa bí mật mở ra, dẫn đến một phòng thí nghiệm. Tại đây, họ phát hiện ra một loại tế bào sống, có khả năng tái tạo và phát triển trong môi trường khắc nghiệt của Sao Hỏa. Mia nhận ra rằng đây có thể là chìa khóa để tái tạo sự sống trên hành tinh này.\n\nTuy nhiên, khi họ chuẩn bị mang mẫu tế bào về Trái Đất, một cơn bão bụi bất ngờ ập đến. Họ phải nhanh chóng rời khỏi tòa nhà và trở về tàu. Trong lúc chạy trốn, Mia đã để lại một thiết bị ghi lại tất cả thông tin về nền văn minh cổ đại và mẫu tế bào.\n\nKhi Horizon cất cánh trở về Trái Đất, Mia cảm thấy một nỗi buồn sâu sắc. Họ đã tìm thấy dấu hiệu của sự sống, nhưng cũng nhận ra rằng những gì họ đã khám phá có thể không bao giờ được chia sẻ với thế giới. Tuy nhiên, cô biết rằng hành trình này chỉ là khởi đầu cho những khám phá vĩ đại hơn về vũ trụ.\n\nKhi tàu trở về, Mia nhìn ra cửa sổ, thấy Sao Hỏa dần khuất xa. Cô thầm hứa sẽ tiếp tục cuộc hành trình khám phá, không chỉ cho bản thân mà cho cả nhân loại. Hành tinh đỏ vẫn còn nhiều bí ẩn chờ được khám phá, và cô sẽ không dừng lại cho đến khi tìm ra tất cả.",
+        "case_failure_type": "out_of_scope",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": []
+    },
+    {
+      "id": "GM01_change_topic_keep_timeframe",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": true,
+      "metadata": {
+        "what_it_tests": "Multi-turn: thay chủ đề nhưng giữ nguồn web, topic=news và timeframe=week từ ngữ cảnh."
+      },
+      "input": [
+        {
+          "role": "user",
+          "content": "Tìm tin tức về pin thể rắn trong tuần này."
+        },
+        {
+          "role": "user",
+          "content": "Đổi chủ đề sang robot hình người."
+        },
+        {
+          "role": "user",
+          "content": "Giữ nguồn web và khoảng thời gian tuần này; chỉ tìm robot hình người."
+        }
+      ],
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "robot hình người",
+              "topic": "news",
+              "timeframe": "week"
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "robot hình người",
+              "topic": "news",
+              "timeframe": "week"
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "wrong_arg_value",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "robot hình người",
+            "topic": "news",
+            "timeframe": "week"
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "robot hình người",
+            "topic": "news",
+            "timeframe": "week",
+            "items": [
+              {
+                "title": "New York school pauses plan to deploy humanlike AI robot teacher after backlash - Greenwich Time",
+                "url": "https://www.greenwichtime.com/business/article/new-york-school-pauses-plan-to-deploy-humanlike-22364217.php",
+                "source": "greenwichtime.com",
+                "summary": "NEW YORK (AP) — A school district in a rural corner of upstate New York is hitting pause on plans to deploy an AI-powered, humanoid robot in the classroom after state education officials, teachers and local residents raised concerns, including the maker's ties to a company that produces hyper realistic sex bots. The Salamanca City Central School District's board approved the nearly $60,000 purchase from Realbotix with visions that “Sally,” as the stationary robot with long brown hair has already been nicknamed, would enhance the education of high school students studying robotics and technology fields. “The robot also provides opportunities for students to learn how the robot is maintained, how it is updated with new approved content, and how to troubleshoot issues.”. “A robot built by a company associated with sex dolls has no business in our classrooms,” said Melinda Person, president of the labor union New York State United Teachers.",
+                "score": 0.44840267
+              },
+              {
+                "title": "Humanoid Robots Enter the Factory: IEEE Humanoids 2026 Sets Labor Displacement as Its Defining Theme - Tech Times",
+                "url": "https://www.techtimes.com/articles/321587/20260725/humanoid-robots-enter-factory-ieee-humanoids-2026-sets-labor-displacement-its-defining-theme.htm",
+                "source": "techtimes.com",
+                "summary": "The paper submission window for the IEEE-RAS International Conference on Humanoid Robots closed Friday — the signal that the world's premier humanoid robotics gathering is now officially in motion for its December 6–9 run at the Santa Clara Convention Center. They will find a field that has already crossed into commercial production — and a community that has named what that transition means: the future of work. The IEEE Robotics and Automation Society designated \"Humanoids and the Future of Work\" as the special topic for its 25th annual edition. Agility Robotics' Digit is working commercial shifts at Toyota Motor Manufacturing Canada's Ontario facility and at a GXO Logistics warehouse in Flowery Branch, Georgia, as the company announced a merger with Churchill Capital Corp XI on June 24, 2026, valuing it at $2.5 billion.",
+                "score": 0.42262435
+              },
+              {
+                "title": "New Humanoid Robot with ‘Smart Skin’ (I Touched It) - CNET",
+                "url": "https://www.cnet.com/videos/new-humanoid-robot-smart-skin-amd-conference-ai-gene01-generative-bionics/",
+                "source": "cnet.com",
+                "summary": "Gene.01 is the new humanoid robot from Generative Bionics, featuring \"smart skin\" embedded with touch sensors and proximity sensors to unlock a new level of awareness in how it interacts with the world. Jesse Orrall (he/him/his) is a Senior Video Producer for CNET.… Read full bio. A new humanoid robot named Gene.01 just debuted at AMD’s Advancing AI conference in San Francisco, featuring a layer of external sensors on its arm called “smart skin.”. As my fingers squeezed the rubbery skin, a rendering of the robot on a nearby TV screen lit up in the area I touched, glowing blue that grew darker the harder I squeezed. The amount of “smart skin” a robot has, where it’s located, and what sort of hands or “end effectors” it will have depend on what work the robot will be made to do. Jesse Orrall (he/him/his) is a Senior Video Producer for CNET.",
+                "score": 0.4120811
+              },
+              {
+                "title": "New York school pauses plan to deploy humanlike AI robot teacher after backlash - NPR",
+                "url": "https://www.npr.org/2026/07/29/g-s1-136072/ai-robot-teacher",
+                "source": "npr.org",
+                "summary": "**New York school pauses plan to deploy humanlike AI robot teacher after backlash** **A school district in upstate New York is pausing plans to deploy an AI-powered, humanoid robot in the classroom after state education officials, teachers and local residents raised concerns.**. # New York school pauses plan to deploy humanlike AI robot teacher after backlash. NEW YORK — A school district in a rural corner of upstate New York is hitting pause on plans to deploy an AI-powered, humanoid robot in the classroom after state education officials, teachers and local residents raised concerns, including the maker's ties to a company that produces hyper realistic sex bots. The Salamanca City Central School District's board approved the nearly $60,000 purchase from Realbotix with visions that \"Sally,\" as the stationary robot with long dark hair has already been nicknamed, would enhance the education of high school students studying robotics and technology fields.",
+                "score": 0.3175749
+              },
+              {
+                "title": "How to invest in humanoid robotics, the potential $5 trillion market that's straight out of sci-fi - Business Insider",
+                "url": "https://www.businessinsider.com/humanoid-robotics-stocks-etfs-how-to-invest-koid-labor-manufacturing-2026-7",
+                "source": "businessinsider.com",
+                "summary": "The latest news and analysis on robotics, from humanoid AI to real-world automation. # How to invest in humanoid robotics, the potential $5 trillion market that’s straight out of science fiction. Yet, there's a real possibility that humanoid robots become an \"economically viable\" replacement for some forms of labor, minting huge returns for investors who manage to get in early, said Krane Shares CIO Brendan Ahern. Morgan Stanley predicts that humanoid robotics will be a $5 trillion business by 2050, with more than a billion robots walking the earth. If generative AI is in the third inning and the cybersecurity ripples it's caused are in the second inning, humanoid robots \"haven't even stepped into the batter's box,\" she said. \"If one of the biggest companies in the world is seeing massive efficiencies, with robots in half of their distribution facilities, then the number of robots is going to go much higher over the long haul,\" Link said.",
+                "score": 0.31384072
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "GM02_latest_to_top_and_limit",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": true,
+      "metadata": {
+        "what_it_tests": "Multi-turn: carry query OpenAI, sửa search_type từ Latest sang Top và áp dụng limit=4."
+      },
+      "input": [
+        {
+          "role": "user",
+          "content": "Tìm các tweet mới nhất về OpenAI."
+        },
+        {
+          "role": "user",
+          "content": "Đổi sang các tweet phổ biến nhất."
+        },
+        {
+          "role": "user",
+          "content": "Giữ từ khóa OpenAI và lấy đúng 4 kết quả."
+        }
+      ],
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "OpenAI",
+              "search_type": "Top",
+              "limit": 4
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "OpenAI",
+              "search_type": "Top",
+              "limit": 4
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "wrong_arg_value",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "social_search",
+          "args": {
+            "query": "OpenAI",
+            "search_type": "Top",
+            "limit": 4
+          },
+          "result": {
+            "tool": "search_tweets",
+            "query": "OpenAI",
+            "search_type": "Top",
+            "items": [
+              {
+                "title": "🚨Let me explain what just happened because I don't think people understand how insane this is.",
+                "summary": "🚨Let me explain what just happened because I don't think people understand how insane this is.\n\n> A woman asked ChatGPT for legal help. It told her to fire her real lawyer. She did.\n\n> Then it wrote 40+ court filings citing laws that don't exist. Cases that never happened. Judges that never ruled.\n\n> The other side spent $300,000 responding to completely made up legal documents.\n\n> An AI hallucinated an entire legal career and nobody noticed for months.\n\n> OpenAI is now being sued for $10 million.\n\nAnd this is the same company that just signed a deal with the Pentagon.\n\nThey can't even stop their AI from faking court cases. But sure, give it access to military intelligence. What could possibly go wrong.",
+                "url": "https://x.com/TukiFromKL/status/2030139120937292237",
+                "source": "@TukiFromKL",
+                "date": "Sat Mar 07 04:30:59 +0000 2026",
+                "metrics": {
+                  "favorites": 161765,
+                  "retweets": 22443,
+                  "views": "9597790"
+                }
+              },
+              {
+                "title": "Sam Altman, CEO of OpenAI:",
+                "summary": "Sam Altman, CEO of OpenAI:\n\n“Chatbots were phase one. Coding agents were phase two. Persistent AI coworkers are next.”\n\nIn the next 2-3 years, the biggest AI products will be built for models that don’t exist yet.\n\nIn this 19 minute conversation, Altman breaks down the 3 waves of AI and explains what founders should build before it becomes obvious to everyone.\n\nBookmark this roadmap for the next 3 years of model evolution",
+                "url": "https://x.com/0xChaseTM/status/2082432251460034646",
+                "source": "@0xChaseTM",
+                "date": "Wed Jul 29 11:45:13 +0000 2026",
+                "metrics": {
+                  "favorites": 20,
+                  "retweets": 3,
+                  "views": "358"
+                }
+              },
+              {
+                "title": "Claude Code just got embarrassed by a solo dev's side project.",
+                "summary": "Claude Code just got embarrassed by a solo dev's side project.\n\nIt's called jcode. Open source. MIT licensed. And the benchmarks are not close.\n\nBoot speed: 14ms to first frame. Claude Code: 3,437ms. That's not a typo — jcode is 245x faster out of the gate.\n\nRAM: One session, 27.8 MB. Claude Code burns through 386.6 MB for the same job — 14x more. Spin up 10 parallel sessions and jcode barely moves (117 MB total). OpenCode explodes to 3.2 GB. Claude Code hits 2.3 GB. jcode just... doesn't.\n\nMemory that actually works like memory. No \"/remember\". No manual recall tool burning your context. Every turn gets embedded into a semantic graph, queried automatically, verified by a sideagent, and injected only when relevant. It consolidates itself in the background — checking for stale facts, resolving conflicts — while you keep typing.\n\n30+ model providers, one binary. Claude, GPT, Gemini, Copilot, Azure, DeepSeek, Groq, Mistral, Ollama, LM Studio, any OpenAI-compatible endpoint. Burn through one subscription? \"/account\" swaps to the next like changing a tab.\n\nSwarm mode turns \"an agent\" into \"a team.\" Spawn multiple agents in one repo and the server chaperones them — file conflicts get flagged in real time, agents DM each other, broadcast to the room, or spin up their own sub-workers. It coordinates itself.\n\nIt rebuilds itself while you use it. Self-dev mode lets the agent edit jcode's own source, recompile, hot-reload the binary, and keep working in your live sessions — mid-conversation.\n\nIt even bailed out Claude Code sessions. Session resume works across Codex, OpenCode, pi, and Claude Code — so if your other tool crashes, you finish the job in jcode instead.\n\nBuilt by one person. Written in Rust. 13k+ stars. A native iOS app is already coming.\n\nLink in comments",
+                "url": "https://x.com/Suryanshti777/status/2082377209214611575",
+                "source": "@Suryanshti777",
+                "date": "Wed Jul 29 08:06:30 +0000 2026",
+                "metrics": {
+                  "favorites": 36,
+                  "retweets": 12,
+                  "views": "5284"
+                }
+              },
+              {
+                "title": "Gilbert Strang, a quiet MIT professor, picked up a piece of chalk and explained the one skill standing between you and e",
+                "summary": "Gilbert Strang, a quiet MIT professor, picked up a piece of chalk and explained the one skill standing between you and every account you have ever blown.\n\nMIT put the entire course online. it has been free for over twenty years. almost nobody finishes it.\n\nHis point: the market never pays in certainties. it pays in probabilities, and a human gut can barely hold one straight. the math that holds ten thousand at once, weighs them, and collapses them into a single call is linear algebra. it is the branch Citadel and OpenAI both pay $400K to hire for.\n\nhe is not a trading guru. his 18.06 lectures are the most watched math class on the planet.\n\nSkip to where he turns a wall of numbers into one vector. a single object carrying a thousand odds at once, in notation a beginner can follow.\n\nNo slides. no jargon. one piece of chalk.\n\na quant I know rewatches lecture one every year before he sizes a single position.\n\nYou do not have a strategy problem. you have a math problem. the fix has been free for two decades, and you are still guessing.",
+                "url": "https://x.com/0xLoran/status/2081760744358445158",
+                "source": "@0xLoran",
+                "date": "Mon Jul 27 15:16:53 +0000 2026",
+                "metrics": {
+                  "favorites": 351,
+                  "retweets": 58,
+                  "views": "44884"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "GM03_cancel_then_greeting",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": true,
+      "metadata": {
+        "what_it_tests": "Multi-turn: yêu cầu tìm kiếm đã bị hủy và turn cuối chỉ cần trả lời trực tiếp, không gọi tool thừa."
+      },
+      "input": [
+        {
+          "role": "user",
+          "content": "Tìm tin tức AI hôm nay giúp mình."
+        },
+        {
+          "role": "user",
+          "content": "Hủy yêu cầu tìm kiếm đó."
+        },
+        {
+          "role": "user",
+          "content": "Không dùng công cụ nữa; chỉ chào mình một câu."
+        }
+      ],
+      "expect": {
+        "no_tool": true
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [],
+        "actual_text": "Chào bạn! Nếu bạn cần gì thêm, hãy cho tôi biết nhé!",
+        "case_failure_type": "unnecessary_tool",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": []
+    },
+    {
+      "id": "GM04_switch_account_timeline_to_topic_search",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": true,
+      "metadata": {
+        "what_it_tests": "Multi-turn: bỏ timeline theo tài khoản, chuyển sang social_search theo chủ đề và dùng các args mới nhất."
+      },
+      "input": [
+        {
+          "role": "user",
+          "content": "Lấy 3 tweet mới nhất của Sam Altman."
+        },
+        {
+          "role": "user",
+          "content": "Không lấy theo tài khoản nữa; tìm tweet theo chủ đề AI."
+        },
+        {
+          "role": "user",
+          "content": "Chỉ lấy 6 tweet phổ biến nhất về AI."
+        }
+      ],
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "AI",
+              "search_type": "Top",
+              "limit": 6
+            }
+          }
+        ]
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "AI",
+              "search_type": "Top",
+              "limit": 6
+            }
+          }
+        ],
+        "actual_text": null,
+        "case_failure_type": "wrong_tool",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": [
+        {
+          "tool": "social_search",
+          "args": {
+            "query": "AI",
+            "search_type": "Top",
+            "limit": 6
+          },
+          "result": {
+            "tool": "search_tweets",
+            "query": "AI",
+            "search_type": "Top",
+            "items": [
+              {
+                "title": "JUST IN: Elon Musk says \"money won't matter in 2036\" because of AI and robots. https://t.co/lNjk0MQ7O9",
+                "summary": "JUST IN: Elon Musk says \"money won't matter in 2036\" because of AI and robots. https://t.co/lNjk0MQ7O9",
+                "url": "https://x.com/WatcherGuru/status/2081123140252360808",
+                "source": "@WatcherGuru",
+                "date": "Sat Jul 25 21:03:16 +0000 2026",
+                "metrics": {
+                  "favorites": 10626,
+                  "retweets": 1067,
+                  "views": "3644888"
+                }
+              },
+              {
+                "title": "this creator just built a zero-delay auto-aim system on an $8 microcontroller",
+                "summary": "this creator just built a zero-delay auto-aim system on an $8 microcontroller\n\nhe deployed a custom local AI algorithm on a cheap ESP-32 to track human movement with absolute 0-pixel accuracy.\n\nthe system completely eliminates standard computation delay. it processes the bounding box and moves the sniper reticle instantly, locking onto the target in real time. the next step is hooking it up to a physical robotic arm.\n\nit proves you don't need a massive GPU rig to run complex computer vision.\n\n1. runs locally on a microcontroller\n2. local AI inference for zero latency\n3. 100% targeting precision\n\nwhen an eight-dollar chip can track movement with zero latency, AI becomes dangerous local infrastructure. this article breaks down exactly how the ESP-32 is powering this physical hardware shift.",
+                "url": "https://x.com/ardchain/status/2082022516466577474",
+                "source": "@ardchain",
+                "date": "Tue Jul 28 08:37:04 +0000 2026",
+                "metrics": {
+                  "favorites": 4143,
+                  "retweets": 410,
+                  "views": "861357"
+                }
+              },
+              {
+                "title": "A 22-year-old makes $30,000 a month from children’s videos without ever showing his face or drawing a single frame.",
+                "summary": "A 22-year-old makes $30,000 a month from children’s videos without ever showing his face or drawing a single frame.\n\nHis younger brother watches the channel at breakfast without knowing who owns it.\n\nOne morning, the same episode played three times. The boy kept restarting it for the song and the familiar character. His brother sat across the table watching the exact replay loop that built the business.\n\nHe never begins with a blank page. He finds children’s videos that already earned millions of views and gives Claude the transcript and visual structure.\n\nClaude extracts the mechanics without copying the story: song structure, character rhythm, scene pacing, opening hook and bright visual pattern. Then it writes an original episode around the same recurring hero used across his entire channel.\n\nAI generates the voice and animation. He approves the episode and publishes it without drawing, filming or appearing on camera.\n\nThe $30,000 does not come from one viral cartoon. It comes from a growing library children recognize and replay while parents get a few quiet minutes.\n\nHis younger brother sees a cartoon.\n\nYouTube sees repeat viewing.\n\nHe sees an asset that compounds every morning.",
+                "url": "https://x.com/woody_research/status/2081457064354906546",
+                "source": "@woody_research",
+                "date": "Sun Jul 26 19:10:10 +0000 2026",
+                "metrics": {
+                  "favorites": 2018,
+                  "retweets": 337,
+                  "views": "187189"
+                }
+              },
+              {
+                "title": "R.I.P. video editing.",
+                "summary": "R.I.P. video editing.\n\nI filmed one take. AI did the rest.\n\n&gt;upload a raw clip to Arcads\n&gt;write one prompt per clip\n&gt;it edits the world around you\n\nObjects fly. Figurines fight. A bottle turns into a cat.\n\nComment \"OMNI\" and I'll send you the exact prompts https://t.co/WEDOUMSZ4r",
+                "url": "https://x.com/rom1trs/status/2079521718792499635",
+                "source": "@rom1trs",
+                "date": "Tue Jul 21 10:59:48 +0000 2026",
+                "metrics": {
+                  "favorites": 2681,
+                  "retweets": 342,
+                  "views": "161218"
+                }
+              },
+              {
+                "title": "Anthropic engineer:",
+                "summary": "Anthropic engineer:\n\n\"You're not supposed to prompt Claude. You're supposed to build a system that prompts itself.\"\n\nIn 45 minutes she shows exactly how Anthropic builds agents that remember, fix their own mistakes and get smarter with every run.\n\nThis beats any paid course on agents I've seen.\n\nWatch it, then read the guide on building loops below.",
+                "url": "https://x.com/AnatoliKopadze/status/2080286550005358977",
+                "source": "@AnatoliKopadze",
+                "date": "Thu Jul 23 13:38:58 +0000 2026",
+                "metrics": {
+                  "favorites": 8832,
+                  "retweets": 1202,
+                  "views": "2069735"
+                }
+              },
+              {
+                "title": "&gt; llevas meses copiando el mismo prompt de un doc a otro",
+                "summary": "&gt; llevas meses copiando el mismo prompt de un doc a otro\n&gt; hix ai te deja guardarlo como skill directamente desde el chat\n&gt; lo subes una vez, lo usas siempre\n\nesto es tener memoria de verdad, no un prompt perdido https://t.co/AH1SoJOB0j",
+                "url": "https://x.com/mattknowsai/status/2082443893593751701",
+                "source": "@mattknowsai",
+                "date": "Wed Jul 29 12:31:28 +0000 2026",
+                "metrics": {
+                  "favorites": 165,
+                  "retweets": 37,
+                  "views": "9924"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "GM05_cancel_research_for_out_of_scope_code",
+      "phase": "B",
+      "suite": "group",
+      "case_suite": "group",
+      "is_multiturn": true,
+      "metadata": {
+        "what_it_tests": "Multi-turn: yêu cầu research cũ đã bị hủy và turn cuối là coding ngoài phạm vi, nên không gọi tool."
+      },
+      "input": [
+        {
+          "role": "user",
+          "content": "Tìm tin robotics trên web."
+        },
+        {
+          "role": "user",
+          "content": "Bỏ yêu cầu nghiên cứu đó."
+        },
+        {
+          "role": "user",
+          "content": "Thay vào đó hãy viết một đoạn mã JavaScript tính giai thừa."
+        }
+      ],
+      "expect": {
+        "no_tool": true
+      },
+      "result": {
+        "passed": true,
+        "routing_correct": true,
+        "args_correct": true,
+        "actual_tool_calls": [],
+        "actual_text": "Yêu cầu viết mã JavaScript để tính giai thừa nằm ngoài phạm vi hỗ trợ của tôi. Tuy nhiên, tôi có thể giúp bạn tìm kiếm thông tin hoặc tài liệu liên quan đến giai thừa hoặc lập trình JavaScript nếu bạn cần.",
+        "case_failure_type": "out_of_scope",
+        "observed_mismatch": null,
+        "failure_type": null,
+        "failures": []
+      },
+      "tool_results": []
+    }
+  ]
+}

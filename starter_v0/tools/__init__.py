@@ -19,6 +19,7 @@ from .policy.tool import search_company_policy
 from .social_search.tool import search_tweets
 from .send.tool import send_telegram
 from .lookup.tool import web_search
+from .extract_keywords.tool import extract_keywords
 
 
 # NOTE (starter_v0): tool names here are intentionally vague. These keys are the
