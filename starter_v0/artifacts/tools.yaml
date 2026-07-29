@@ -109,3 +109,13 @@ tools:
         max_pages: {type: integer, default: 5, description: "Số trang"}
         max_chars: {type: integer, default: 8000, description: "Số ký tự"}
       required: [arxiv_url]
+
+  - name: extract_keywords
+    description: "Trích xuất danh sách từ khóa chính xuất hiện phổ biến từ một đoạn văn bản."
+    parameters:
+      type: object
+      properties:
+        text: {type: string, default: "", description: "Đoạn văn bản cần phân tích từ khóa"}
+        top_n: {type: integer, default: 5, description: "Số lượng từ khóa cần lấy"}
+      required: [text]
+
