@@ -9,14 +9,27 @@
 tools:
   # ---------------- Core tools ----------------
   - name: clarify
-    description: "Gửi một câu hỏi cho người dùng."
+    description: >
+      Gửi một câu hỏi cho người dùng khi thiếu thông tin cần thiết để hành động,
+      hoặc khi cần xác nhận trước một hành động có tác động thật (ví dụ: gửi/đăng
+      nội dung qua `send`).
     parameters:
       type: object
       properties:
-        question: {type: string, default: "", description: "Câu hỏi"}
-        response_type: {type: string, enum: [text, yes_no, choice], default: "text", description: "Kiểu trả lời"}
-        options: {type: array, default: [], items: {type: string}, description: "Các lựa chọn"}
-      required: [question]
+        question: {type: string, default: "", description: "Câu hỏi gửi cho người dùng"}
+        response_type:
+          type: string
+          enum: [text, yes_no, choice]
+          description: >
+            Bắt buộc chọn đúng loại câu hỏi:
+            "yes_no" khi cần xác nhận có/không trước một hành động nhạy cảm/có
+            tác động thật (ví dụ trước khi gọi `send`);
+            "text" khi cần người dùng cung cấp thông tin còn thiếu ở dạng tự do
+            (ví dụ: URL, tên tài khoản, nội dung);
+            "choice" khi có sẵn danh sách lựa chọn cụ thể để người dùng chọn
+            (dùng kèm `options`).
+        options: {type: array, default: [], items: {type: string}, description: "Danh sách lựa chọn, chỉ dùng khi response_type là choice"}
+      required: [question, response_type]
 
   - name: timeline
     description: "Lấy các bài đăng gần đây."
@@ -28,7 +41,13 @@ tools:
       required: [screenname]
 
   - name: social_search
-    description: "Tìm trên mạng xã hội."
+    description: >
+      Tìm bài đăng trên một nền tảng mạng xã hội cụ thể (ví dụ Twitter/X).
+      Chỉ dùng khi user hỏi rõ về bài đăng, ý kiến, phản ứng của mọi người
+      trên một nền tảng mạng xã hội cụ thể được nêu tên. Nếu user không nhắc
+      đến nền tảng mạng xã hội cụ thể, hoặc yêu cầu chuyển từ mạng xã hội
+      sang tìm tin tức/web nói chung (ví dụ "bỏ Twitter, chuyển sang web"),
+      dùng `lookup` thay vì tool này.
     parameters:
       type: object
       properties:
@@ -37,8 +56,19 @@ tools:
         limit: {type: integer, default: 5, description: "Số lượng"}
       required: [query]
 
+
   - name: lookup
-    description: "Tra cứu thông tin trên internet."
+    description: >
+      Tra cứu thông tin trên internet nói chung (web search / news search).
+      Dùng khi user hỏi về tin tức, sự kiện, thông tin chung — không hỏi cụ thể
+      về bài đăng/ý kiến trên một nền tảng mạng xã hội cụ thể (ví dụ Twitter/X).
+      Nếu request nhắc "tin tức", "hôm nay có gì", hoặc user nói rõ muốn tìm
+      trên web/news thay vì mạng xã hội, dùng tool này, không dùng
+      `social_search`. Đặt topic="news" khi câu hỏi về tin tức/sự kiện gần
+      đây; đặt timeframe khớp với mốc thời gian user nêu (ví dụ "hôm nay" ->
+      "day"). Khi một multi-turn conversation đã xác lập topic hoặc timeframe
+      ở lượt trước và lượt hiện tại chỉ đổi chủ đề tìm kiếm (query), vẫn giữ
+      nguyên topic/timeframe đã xác lập trừ khi user nói rõ muốn đổi.
     parameters:
       type: object
       properties:
@@ -131,7 +161,14 @@ tools:
 
   # ---------------- Bonus tools ----------------
   - name: send
-    description: "Gửi một đoạn văn bản đi."
+    description: >
+      Gửi một đoạn văn bản đi (có tác động thật, ví dụ đăng lên kênh Telegram
+      thật). KHÔNG được gọi tool này trực tiếp khi user mới yêu cầu đăng/gửi
+      mà chưa xác nhận. Trước khi gọi `send`, luôn gọi `clarify` với
+      response_type="yes_no" để xác nhận trước — bất kể nội dung cụ thể cần
+      gửi đã có sẵn hay còn thiếu. Nếu nội dung còn thiếu, vẫn hỏi xác nhận
+      yes_no trước; chỉ hỏi xin nội dung (response_type="text") ở lượt sau,
+      sau khi user đã xác nhận đồng ý.
     parameters:
       type: object
       properties:
