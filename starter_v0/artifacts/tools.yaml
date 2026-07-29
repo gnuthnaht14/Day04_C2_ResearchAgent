@@ -77,6 +77,58 @@ tools:
         headline: {type: string, default: "", description: "Tiêu đề"}
       required: [items, template]
 
+  # ---------------- Team tools ----------------
+  - name: deduplicate_results
+    description: >
+      Loại bỏ các item trùng lặp trong kết quả research đã thu thập.
+      Dùng sau một hoặc nhiều retrieval tool và trước format khi các
+      nguồn có thể trùng URL hoặc tiêu đề. Không dùng để tìm kiếm,
+      đọc URL, kiểm tra link hay trình bày câu trả lời cuối.
+    parameters:
+      type: object
+      properties:
+        items:
+          type: array
+          description: "Danh sách item research đã có cần loại trùng."
+          items:
+            type: object
+            properties:
+              title: {type: string}
+              url: {type: string}
+              source: {type: string}
+              summary: {type: string}
+              section: {type: string}
+        match_by:
+          type: string
+          enum: [url, title, url_or_title]
+          default: url_or_title
+          description: "Tiêu chí xác định item trùng; mặc định so theo URL hoặc tiêu đề."
+      required: [items]
+
+  - name: check_urls
+    description: >
+      Kiểm tra khả năng truy cập của tối đa 10 URL HTTP(S) công khai
+      đã có trong kết quả research. Trả về HTTP status, URL sau redirect
+      và content type. Dùng trước khi trình bày link hoặc citation. Không
+      dùng để tìm URL hay đọc/tóm tắt nội dung; dùng lookup hoặc fetch
+      cho các mục đích đó.
+    parameters:
+      type: object
+      properties:
+        urls:
+          type: array
+          minItems: 1
+          maxItems: 10
+          description: "Danh sách URL HTTP(S) công khai cần kiểm tra."
+          items: {type: string}
+        timeout_seconds:
+          type: integer
+          minimum: 1
+          maximum: 30
+          default: 5
+          description: "Thời gian chờ tối đa cho mỗi URL."
+      required: [urls]
+
   # ---------------- Bonus tools ----------------
   - name: send
     description: "Gửi một đoạn văn bản đi."

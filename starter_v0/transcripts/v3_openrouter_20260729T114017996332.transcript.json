@@ -1,0 +1,28 @@
+{
+  "transcript_id": "v3_openrouter_20260729T114017996332",
+  "version": "v3",
+  "artifact_version": "v3+p2ae81376a47d+t6cdb53d5d7b8",
+  "prompt_hash": "2ae81376a47d6ff3c98a34ddeacd590f8970c37b87e976482aec473ebbb58626",
+  "tools_hash": "6cdb53d5d7b8de80d60b298b1357f462cedbedfae261d5ba60b08ccc401687c5",
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "system_prompt": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\system_prompt.md",
+  "tools": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\tools.yaml",
+  "history_window": 5,
+  "max_tool_rounds": 4,
+  "created_at": "2026-07-29T11:40:17",
+  "updated_at": "2026-07-29T11:40:43",
+  "turns": [
+    {
+      "turn_index": 1,
+      "started_at": "2026-07-29T11:40:28",
+      "user": "tìm cho tôi các bài báo về AI",
+      "status": "provider_error",
+      "assistant_text": null,
+      "rounds": [],
+      "tool_events": [],
+      "error": "RuntimeError: Missing API key env var: OPENROUTER_API_KEY",
+      "ended_at": "2026-07-29T11:40:30"
+    }
+  ]
+}
