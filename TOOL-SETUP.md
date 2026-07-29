@@ -48,12 +48,12 @@ ANTHROPIC_API_KEY=...
 GEMINI_API_KEY=...
 ```
 
-Nếu chọn provider khác, thay `--provider openrouter` bằng provider đó trong **tất cả** lệnh `preflight_provider.py`, `run_eval.py` và `chat.py`.
+Nếu chọn provider khác, thay `--provider openai` bằng provider đó trong **tất cả** lệnh `preflight_provider.py`, `run_eval.py` và `chat.py`.
 
 Preflight:
 
 ```bash
-python scripts/preflight_provider.py --provider openrouter
+python scripts/preflight_provider.py --provider openai
 ```
 
 Preflight chỉ kiểm tra model provider có trả structured tool call. Nó không kiểm tra Tavily, Firecrawl, RapidAPI, arXiv hoặc Telegram; dùng các smoke test bên dưới cho từng tool API.
