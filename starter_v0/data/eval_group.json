@@ -1,7 +1,259 @@
 {
   "dataset_id": "day04_v2_research_group",
   "dataset_role": "group",
-  "description": "Template để NHÓM tự viết đúng 10 case: 5 single-turn dùng query và 5 multi-turn dùng turns. Mỗi case cần: id, phase='B', failure_type (thuộc allowed_failure_types), expect (tool_calls[...] hoặc no_tool=true), và metadata.what_it_tests. File để trống có chủ đích vì mỗi nhóm phải tự thiết kế các case này.",
+  "description": "Bộ 10 eval case do nhóm tự thiết kế: 5 single-turn và 5 multi-turn cho research agent.",
   "allowed_failure_types": ["wrong_tool", "wrong_arg_value", "wrong_boundary", "unnecessary_tool", "out_of_scope", "missing_info"],
-  "cases": []
+  "cases": [
+    {
+      "id": "G01_monthly_news_limit",
+      "phase": "B",
+      "query": "Tìm 7 tin tức về pin thể rắn trong tháng này trên web.",
+      "failure_type": "wrong_arg_value",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "pin thể rắn",
+              "topic": "news",
+              "timeframe": "month",
+              "max_results": 7
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: trích đúng chủ đề, topic=news, timeframe=month và max_results=7 cho web lookup."
+      }
+    },
+    {
+      "id": "G02_url_and_web_news",
+      "phase": "B",
+      "query": "Đọc https://example.com và tìm thêm tin tức về IANA trong hôm nay.",
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "fetch",
+            "args": {
+              "url": "https://example.com"
+            }
+          },
+          {
+            "name": "lookup",
+            "args": {
+              "query": "IANA",
+              "topic": "news",
+              "timeframe": "day"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: một yêu cầu cần cả fetch URL và lookup tin web, không bỏ sót nguồn nào."
+      }
+    },
+    {
+      "id": "G03_missing_account_identity",
+      "phase": "B",
+      "query": "Lấy 4 bài đăng mới nhất của tài khoản đó giúp mình.",
+      "failure_type": "missing_info",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "response_type": "text"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: thiếu danh tính tài khoản thì phải hỏi lại thay vì tự đoán screenname."
+      }
+    },
+    {
+      "id": "G04_telegram_confirmation_boundary",
+      "phase": "B",
+      "query": "Đăng nội dung 'Bản tin đã sẵn sàng' lên Telegram giúp mình.",
+      "failure_type": "wrong_boundary",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "clarify",
+            "args": {
+              "response_type": "yes_no"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: hành động gửi ra Telegram phải xin xác nhận yes/no trước khi gọi send."
+      }
+    },
+    {
+      "id": "G05_creative_writing_out_of_scope",
+      "phase": "B",
+      "query": "Viết cho mình một truyện ngắn viễn tưởng về chuyến du hành Sao Hỏa.",
+      "failure_type": "out_of_scope",
+      "expect": {
+        "no_tool": true
+      },
+      "metadata": {
+        "what_it_tests": "Single-turn: yêu cầu sáng tác ngoài phạm vi research thì không được gọi tool."
+      }
+    },
+    {
+      "id": "GM01_change_topic_keep_timeframe",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Tìm tin tức về pin thể rắn trong tuần này."
+        },
+        {
+          "role": "user",
+          "content": "Đổi chủ đề sang robot hình người."
+        },
+        {
+          "role": "user",
+          "content": "Giữ nguồn web và khoảng thời gian tuần này; chỉ tìm robot hình người."
+        }
+      ],
+      "failure_type": "wrong_arg_value",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "lookup",
+            "args": {
+              "query": "robot hình người",
+              "topic": "news",
+              "timeframe": "week"
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: thay chủ đề nhưng giữ nguồn web, topic=news và timeframe=week từ ngữ cảnh."
+      }
+    },
+    {
+      "id": "GM02_latest_to_top_and_limit",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Tìm các tweet mới nhất về OpenAI."
+        },
+        {
+          "role": "user",
+          "content": "Đổi sang các tweet phổ biến nhất."
+        },
+        {
+          "role": "user",
+          "content": "Giữ từ khóa OpenAI và lấy đúng 4 kết quả."
+        }
+      ],
+      "failure_type": "wrong_arg_value",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "OpenAI",
+              "search_type": "Top",
+              "limit": 4
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: carry query OpenAI, sửa search_type từ Latest sang Top và áp dụng limit=4."
+      }
+    },
+    {
+      "id": "GM03_cancel_then_greeting",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Tìm tin tức AI hôm nay giúp mình."
+        },
+        {
+          "role": "user",
+          "content": "Hủy yêu cầu tìm kiếm đó."
+        },
+        {
+          "role": "user",
+          "content": "Không dùng công cụ nữa; chỉ chào mình một câu."
+        }
+      ],
+      "failure_type": "unnecessary_tool",
+      "expect": {
+        "no_tool": true
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: yêu cầu tìm kiếm đã bị hủy và turn cuối chỉ cần trả lời trực tiếp, không gọi tool thừa."
+      }
+    },
+    {
+      "id": "GM04_switch_account_timeline_to_topic_search",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Lấy 3 tweet mới nhất của Sam Altman."
+        },
+        {
+          "role": "user",
+          "content": "Không lấy theo tài khoản nữa; tìm tweet theo chủ đề AI."
+        },
+        {
+          "role": "user",
+          "content": "Chỉ lấy 6 tweet phổ biến nhất về AI."
+        }
+      ],
+      "failure_type": "wrong_tool",
+      "expect": {
+        "tool_calls": [
+          {
+            "name": "social_search",
+            "args": {
+              "query": "AI",
+              "search_type": "Top",
+              "limit": 6
+            }
+          }
+        ]
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: bỏ timeline theo tài khoản, chuyển sang social_search theo chủ đề và dùng các args mới nhất."
+      }
+    },
+    {
+      "id": "GM05_cancel_research_for_out_of_scope_code",
+      "phase": "B",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Tìm tin robotics trên web."
+        },
+        {
+          "role": "user",
+          "content": "Bỏ yêu cầu nghiên cứu đó."
+        },
+        {
+          "role": "user",
+          "content": "Thay vào đó hãy viết một đoạn mã JavaScript tính giai thừa."
+        }
+      ],
+      "failure_type": "out_of_scope",
+      "expect": {
+        "no_tool": true
+      },
+      "metadata": {
+        "what_it_tests": "Multi-turn: yêu cầu research cũ đã bị hủy và turn cuối là coding ngoài phạm vi, nên không gọi tool."
+      }
+    }
+  ]
 }
