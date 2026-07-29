@@ -1,21 +1,31 @@
-# Agent Eval Playground — Demo UI/UX
+# Agent Eval Playground — Live Research Agent UI
 
-Giao diện **demo tĩnh** (không nối backend) cho Agent Trace/Eval Playground, áp dụng phong cách **Pastel Lavender Glassmorphism** từ `AI_Chat_UI_Style_Config_and_Prompt.md` lên bộ yêu cầu chức năng trong `yeucau.md`.
+Giao diện **Pastel Lavender Glassmorphism** đã được nối với research
+agent trong `starter_v0/`. Backend tái sử dụng `run_model_tool_loop` từ
+`starter_v0/chat.py`, thực thi tool thật và lưu transcript thật.
 
 ## Cách chạy
-Không cần build. Chỉ cần mở:
 
-```bash
-open index.html
+Từ thư mục gốc repository trên Windows PowerShell:
+
+```powershell
+cd starter_v0
+.\.venv\Scripts\Activate.ps1
+python app.py --provider openai --version v2
 ```
 
-Hoặc kéo file `index.html` thẳng vào trình duyệt. Tailwind + Lucide + Google Fonts tải qua CDN (cần internet).
+Mở `http://127.0.0.1:8501`. Không mở `index.html` trực tiếp vì
+frontend cần API do `starter_v0/app.py` cung cấp. Tailwind, Lucide và Google
+Fonts tải qua CDN nên giao diện cần internet để hiển thị đúng style.
 
 ## Tech
-- HTML tĩnh + Tailwind Play CDN (config custom theo §3 design system)
+
+- HTML + Tailwind Play CDN
 - Lucide Icons (CDN)
 - Plus Jakarta Sans + JetBrains Mono (Google Fonts)
-- Vanilla JS cho tương tác demo
+- Vanilla JS gọi API local
+- Python `ThreadingHTTPServer` trong `starter_v0/app.py`
+- Agent loop dùng chung với CLI trong `starter_v0/chat.py`
 
 ## Đã triển khai theo yêu cầu (`yeucau.md`)
 - **Top Bar (§1.1):** dropdown Provider / Model / artifact_version, nút Run Single-case / Run Suite, toggle Single vs Side-by-Side.
@@ -25,4 +35,13 @@ Hoặc kéo file `index.html` thẳng vào trình duyệt. Tailwind + Lucide + G
 - **Core #1–#8:** Request/Final Response, trace round/tool events, transcript timeline, version metadata, export buttons, saved runs, visual Tool-vs-Assistant, safety confirmation boundary.
 - **Nice-to-have:** Expandable tool rows với 3 tab, Side-by-Side Compare (v0 FAIL vs v1.2 PASS với diffing highlight), Replay button, Evidence export button, Safety Confirm Modal (`auto_send=false`, toggle `confirmed: true`).
 
-> Đây chỉ là giao diện demo — toàn bộ dữ liệu là mock cứng inline trong `index.html` (theo `RunObject` schema §4 của `yeucau.md`).
+## Dữ liệu thật được hiển thị
+
+- response cuối cùng của agent;
+- từng round, tool name, arguments và result/error;
+- provider, model và artifact version;
+- danh sách `starter_v0/runs/*.json`;
+- transcript lưu vào `starter_v0/transcripts/*.transcript.json`.
+
+Nút Run Suite được giữ ở trạng thái disabled; dùng `run_eval.py` cho suite
+eval. Side-by-Side cũng đang ẩn cho đến khi được nối với hai run thật.

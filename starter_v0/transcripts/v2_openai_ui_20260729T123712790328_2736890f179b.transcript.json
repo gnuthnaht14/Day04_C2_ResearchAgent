@@ -1,0 +1,277 @@
+{
+  "transcript_id": "v2_openai_ui_20260729T123712790328_2736890f179b",
+  "session_id": "2736890f179b",
+  "version": "v2",
+  "artifact_version": "v2+p2ae81376a47d+t6400ec778743",
+  "prompt_hash": "2ae81376a47d6ff3c98a34ddeacd590f8970c37b87e976482aec473ebbb58626",
+  "tools_hash": "6400ec77874387b81777aad57126034395ab723cc3611202671d4397061f7f26",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "system_prompt": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\system_prompt.md",
+  "tools": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\tools.yaml",
+  "history_window": 5,
+  "max_tool_rounds": 4,
+  "created_at": "2026-07-29T12:37:12",
+  "updated_at": "2026-07-29T12:37:29",
+  "turns": [
+    {
+      "turn_index": 1,
+      "started_at": "2026-07-29T12:37:12",
+      "user": "tìm cho tôi tất cả bài báo của elon musk mới nhất",
+      "status": "answered",
+      "assistant_text": "Here are the latest research papers related to Elon Musk:\n\n1. **[Practitioners At The Limit: Bereavement, Mockery and Ideology in Response to Crisis](http://arxiv.org/abs/2606.30667v1)**\n   - **Authors:** Shahpour Akhavi\n   - **Published:** June 18, 2026\n   - **Summary:** This study discusses the crisis faced by software industry employees, particularly after Elon Musk's changes at Twitter in 2022, and explores their responses, including countercultural movements and shifts in professional priorities.\n   - **[PDF Link](https://arxiv.org/pdf/2606.30667v1)**\n\n2. **[How Similar Are Grokipedia and Wikipedia? A Multi-Dimensional Textual and Structural Comparison](http://arxiv.org/abs/2510.26899v5)**\n   - **Authors:** Taha Yasseri, Saeedeh Mohammadi\n   - **Published:** October 30, 2025\n   - **Summary:** This paper compares Grokipedia, an AI-generated encyclopedia by Elon Musk's xAI, with Wikipedia, analyzing biases and structural differences in their content.\n   - **[PDF Link](https://arxiv.org/pdf/2510.26899v5)**\n\n3. **[Rabble-Rousers in the New King's Court: Algorithmic Effects on Account Visibility in Pre-X Twitter](http://arxiv.org/abs/2512.06129v2)**\n   - **Authors:** Alexandros Efstratiou, Kayla Duskin, Kate Starbird, Emma Spiro\n   - **Published:** December 5, 2025\n   - **Summary:** This research examines the visibility of right-leaning accounts on Twitter before its rebranding to X, highlighting the influence of Elon Musk on account exposure.\n   - **[PDF Link](https://arxiv.org/pdf/2512.06129v2)**\n\n4. **[Prototype-Guided Concept Erasure in Diffusion Models](http://arxiv.org/abs/2603.08271v1)**\n   - **Authors:** Yuze Cai, Jiahao Lu, Hongxiang Shi, Yichao Zhou, Hong Lu\n   - **Published:** March 9, 2026\n   - **Summary:** This paper discusses methods for concept erasure in image generation models, including the challenges of erasing broad concepts like \"Elon Musk.\"\n   - **[PDF Link](https://arxiv.org/pdf/2603.08271v1)**\n\n5. **[I Dropped a Neural Net](http://arxiv.org/abs/2602.19845v1)**\n   - **Authors:** Hyunwoo Park\n   - **Published:** February 23, 2026\n   - **Summary:** This paper presents a puzzle involving neural networks discussed in a podcast featuring Elon Musk, focusing on the complexities of ordering neural network layers.\n   - **[PDF Link](https://arxiv.org/pdf/2602.19845v1)**\n\nIf you need more information or specific details about any of these papers, feel free to ask!",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "papers",
+              "args": {
+                "query": "Elon Musk",
+                "max_results": 5,
+                "sort_by": "lastUpdatedDate"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "papers",
+              "args": {
+                "query": "Elon Musk",
+                "max_results": 5,
+                "sort_by": "lastUpdatedDate"
+              },
+              "result": {
+                "tool": "arxiv_search",
+                "query": "Elon Musk",
+                "api_query": "all:Elon AND all:Musk",
+                "total_results": 29,
+                "items": [
+                  {
+                    "arxiv_id": "2606.30667v1",
+                    "title": "Practitioners At The Limit: Bereavement, Mockery and Ideology in Response to Crisis",
+                    "summary": "After decades in which the software industry heroized its technical employees, our current moment finds those employees in crisis. Economically, they are squeezed by a job market that has turned on them since Elon Musk gutted Twitter in 2022. Politically, their craft is continually pressed into the service of an ever tighter alliance between Big Tech and authoritarianism. Professionally, they find themselves less and less able to contribute anything good to anyone within business models that are running out of room to pretend they do anything but extract. Technically, they are confronted with a much-hyped technology, generative AI, that distorts their work while purporting to make them redundant. And emotionally, they are simply not ok - as designer and developer Andrew Sempere puts it, \"I think the word I'm looking for is: bereft.\" This study draws from a series of practitioner interviews undertaken for a current dissertation in STS and from ongoing content analysis of practitioners' public statements on blogs, microblogs, podcasts and videos to argue that much of the workforce of technocapitalism is actively unaligning itself from that system's priorities and seeking new ones. Countercultural responses among practitioners are proliferating, including mockery of technocapitalists and technocapitalism, rehabilitation of Luddism, interest in organized labour, and endorsement of alternate systems including anarchism and communism. Whether software practitioners will form an organized enough response to decisively influence the crises that beset them (and, often through their products, the wider world) remains to be seen. But heightened critical attention should be paid to this centrally-located population of technosocial actors in their new and volatile state.",
+                    "authors": [
+                      "Shahpour Akhavi"
+                    ],
+                    "published": "2026-06-18T15:11:37Z",
+                    "updated": "2026-06-18T15:11:37Z",
+                    "url": "http://arxiv.org/abs/2606.30667v1",
+                    "pdf_url": "https://arxiv.org/pdf/2606.30667v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.CY",
+                    "categories": [
+                      "cs.CY"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2510.26899v5",
+                    "title": "How Similar Are Grokipedia and Wikipedia? A Multi-Dimensional Textual and Structural Comparison",
+                    "summary": "The launch of Grokipedia, an AI-generated encyclopedia developed by Elon Musk's xAI, was presented as a response to perceived ideological and structural biases in Wikipedia, aiming to produce \"truthful\" entries using the Grok large language model. Yet whether an AI-driven alternative can escape the biases and limitations of human-edited platforms remains unclear. This study conducts a large-scale computational comparison of 17,790 matched article pairs from the 20,000 most-edited English Wikipedia pages. Using metrics spanning lexical richness, readability, reference density, structural features, and semantic similarity, we assess how closely the two platforms align in form and substance. We find that Grokipedia articles are substantially longer and contain significantly fewer references per word. Moreover, Grokipedia's content divides into two distinct groups: one that remains semantically and stylistically aligned with Wikipedia, and another that diverges sharply. Among the dissimilar articles, we observe a systematic rightward shift in the political bias of frequently cited news media sources, concentrated primarily in entries related to history and religion, and literature and art. More broadly, the findings indicate that AI-generated encyclopedic content departs from established editorial norms, favoring narrative expansion over citation-based verification, raising questions about transparency, provenance, and the governance of knowledge in automated information systems.",
+                    "authors": [
+                      "Taha Yasseri",
+                      "Saeedeh Mohammadi"
+                    ],
+                    "published": "2025-10-30T18:04:46Z",
+                    "updated": "2026-04-10T13:08:56Z",
+                    "url": "http://arxiv.org/abs/2510.26899v5",
+                    "pdf_url": "https://arxiv.org/pdf/2510.26899v5",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.CY",
+                    "categories": [
+                      "cs.CY",
+                      "cs.AI",
+                      "cs.SI"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2512.06129v2",
+                    "title": "Rabble-Rousers in the New King's Court: Algorithmic Effects on Account Visibility in Pre-X Twitter",
+                    "summary": "Algorithmic effects on social media platforms have come under recent scrutiny, with several studies reporting that right-leaning accounts tend to receive more exposure. In this paper, we expand upon this body of work using data collected from user feeds after Twitter's change of ownership but before its re-branding to X. We replicate findings from prior work regarding the increased exposure of right-leaning accounts to wider audiences in algorithmically curated compared to reverse-chronological feeds, and, crucially, we further unpack this effect to illuminate what correlated (and did not correlate) with these differences. Our results reveal that right-leaning accounts benefited not necessarily due to their political affiliation, but likely because they behaved in ways associated with algorithmic rewards; namely, posting more agitating content and receiving attention from the platform's owner, Elon Musk, who was the most central network account. We also demonstrate that legacy-verified accounts, like businesses and government officials, received less exposure in the algorithmic feed compared to non-verified or Twitter Blue-verified accounts. We discuss implications of these findings for the intersection between behavioral incentives for algorithmic reach and the health of online discourse.",
+                    "authors": [
+                      "Alexandros Efstratiou",
+                      "Kayla Duskin",
+                      "Kate Starbird",
+                      "Emma Spiro"
+                    ],
+                    "published": "2025-12-05T20:15:29Z",
+                    "updated": "2026-03-18T00:08:26Z",
+                    "url": "http://arxiv.org/abs/2512.06129v2",
+                    "pdf_url": "https://arxiv.org/pdf/2512.06129v2",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.SI",
+                    "categories": [
+                      "cs.SI"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2603.08271v1",
+                    "title": "Prototype-Guided Concept Erasure in Diffusion Models",
+                    "summary": "Concept erasure is extensively utilized in image generation to prevent text-to-image models from generating undesired content. Existing methods can effectively erase narrow concepts that are specific and concrete, such as distinct intellectual properties (e.g. Pikachu) or recognizable characters (e.g. Elon Musk). However, their performance degrades on broad concepts such as ``sexual'' or ``violent'', whose wide scope and multi-faceted nature make them difficult to erase reliably. To overcome this limitation, we exploit the model's intrinsic embedding geometry to identify latent embeddings that encode a given concept. By clustering these embeddings, we derive a set of concept prototypes that summarize the model's internal representations of the concept, and employ them as negative conditioning signals during inference to achieve precise and reliable erasure. Extensive experiments across multiple benchmarks show that our approach achieves substantially more reliable removal of broad concepts while preserving overall image quality, marking a step towards safer and more controllable image generation.",
+                    "authors": [
+                      "Yuze Cai",
+                      "Jiahao Lu",
+                      "Hongxiang Shi",
+                      "Yichao Zhou",
+                      "Hong Lu"
+                    ],
+                    "published": "2026-03-09T11:42:26Z",
+                    "updated": "2026-03-09T11:42:26Z",
+                    "url": "http://arxiv.org/abs/2603.08271v1",
+                    "pdf_url": "https://arxiv.org/pdf/2603.08271v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.CV",
+                    "categories": [
+                      "cs.CV"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2602.19845v1",
+                    "title": "I Dropped a Neural Net",
+                    "summary": "A recent Dwarkesh Patel podcast with John Collison and Elon Musk featured an interesting puzzle from Jane Street: they trained a neural net, shuffled all 96 layers, and asked to put them back in order. Given unlabelled layers of a Residual Network and its training dataset, we recover the exact ordering of the layers. The problem decomposes into pairing each block's input and output projections ($48!$ possibilities) and ordering the reassembled blocks ($48!$ possibilities), for a combined search space of $(48!)^2 \\approx 10^{122}$, which is more than the atoms in the observable universe. We show that stability conditions during training like dynamic isometry leave the product $W_{\\text{out}} W_{\\text{in}}$ for correctly paired layers with a negative diagonal structure, allowing us to use diagonal dominance ratio as a signal for pairing. For ordering, we seed-initialize with a rough proxy such as delta-norm or $\\|W_{\\text{out}}\\|_F$ then hill-climb to zero mean squared error.",
+                    "authors": [
+                      "Hyunwoo Park"
+                    ],
+                    "published": "2026-02-23T13:49:05Z",
+                    "updated": "2026-02-23T13:49:05Z",
+                    "url": "http://arxiv.org/abs/2602.19845v1",
+                    "pdf_url": "https://arxiv.org/pdf/2602.19845v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.LG",
+                    "categories": [
+                      "cs.LG"
+                    ]
+                  }
+                ],
+                "rate_limit_note": "arXiv may return 429 if called too frequently; this tool waits at least 3 seconds between requests in-process."
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": "Here are the latest research papers related to Elon Musk:\n\n1. **[Practitioners At The Limit: Bereavement, Mockery and Ideology in Response to Crisis](http://arxiv.org/abs/2606.30667v1)**\n   - **Authors:** Shahpour Akhavi\n   - **Published:** June 18, 2026\n   - **Summary:** This study discusses the crisis faced by software industry employees, particularly after Elon Musk's changes at Twitter in 2022, and explores their responses, including countercultural movements and shifts in professional priorities.\n   - **[PDF Link](https://arxiv.org/pdf/2606.30667v1)**\n\n2. **[How Similar Are Grokipedia and Wikipedia? A Multi-Dimensional Textual and Structural Comparison](http://arxiv.org/abs/2510.26899v5)**\n   - **Authors:** Taha Yasseri, Saeedeh Mohammadi\n   - **Published:** October 30, 2025\n   - **Summary:** This paper compares Grokipedia, an AI-generated encyclopedia by Elon Musk's xAI, with Wikipedia, analyzing biases and structural differences in their content.\n   - **[PDF Link](https://arxiv.org/pdf/2510.26899v5)**\n\n3. **[Rabble-Rousers in the New King's Court: Algorithmic Effects on Account Visibility in Pre-X Twitter](http://arxiv.org/abs/2512.06129v2)**\n   - **Authors:** Alexandros Efstratiou, Kayla Duskin, Kate Starbird, Emma Spiro\n   - **Published:** December 5, 2025\n   - **Summary:** This research examines the visibility of right-leaning accounts on Twitter before its rebranding to X, highlighting the influence of Elon Musk on account exposure.\n   - **[PDF Link](https://arxiv.org/pdf/2512.06129v2)**\n\n4. **[Prototype-Guided Concept Erasure in Diffusion Models](http://arxiv.org/abs/2603.08271v1)**\n   - **Authors:** Yuze Cai, Jiahao Lu, Hongxiang Shi, Yichao Zhou, Hong Lu\n   - **Published:** March 9, 2026\n   - **Summary:** This paper discusses methods for concept erasure in image generation models, including the challenges of erasing broad concepts like \"Elon Musk.\"\n   - **[PDF Link](https://arxiv.org/pdf/2603.08271v1)**\n\n5. **[I Dropped a Neural Net](http://arxiv.org/abs/2602.19845v1)**\n   - **Authors:** Hyunwoo Park\n   - **Published:** February 23, 2026\n   - **Summary:** This paper presents a puzzle involving neural networks discussed in a podcast featuring Elon Musk, focusing on the complexities of ordering neural network layers.\n   - **[PDF Link](https://arxiv.org/pdf/2602.19845v1)**\n\nIf you need more information or specific details about any of these papers, feel free to ask!",
+          "tool_calls": [],
+          "tool_results": []
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "papers",
+          "args": {
+            "query": "Elon Musk",
+            "max_results": 5,
+            "sort_by": "lastUpdatedDate"
+          },
+          "result": {
+            "tool": "arxiv_search",
+            "query": "Elon Musk",
+            "api_query": "all:Elon AND all:Musk",
+            "total_results": 29,
+            "items": [
+              {
+                "arxiv_id": "2606.30667v1",
+                "title": "Practitioners At The Limit: Bereavement, Mockery and Ideology in Response to Crisis",
+                "summary": "After decades in which the software industry heroized its technical employees, our current moment finds those employees in crisis. Economically, they are squeezed by a job market that has turned on them since Elon Musk gutted Twitter in 2022. Politically, their craft is continually pressed into the service of an ever tighter alliance between Big Tech and authoritarianism. Professionally, they find themselves less and less able to contribute anything good to anyone within business models that are running out of room to pretend they do anything but extract. Technically, they are confronted with a much-hyped technology, generative AI, that distorts their work while purporting to make them redundant. And emotionally, they are simply not ok - as designer and developer Andrew Sempere puts it, \"I think the word I'm looking for is: bereft.\" This study draws from a series of practitioner interviews undertaken for a current dissertation in STS and from ongoing content analysis of practitioners' public statements on blogs, microblogs, podcasts and videos to argue that much of the workforce of technocapitalism is actively unaligning itself from that system's priorities and seeking new ones. Countercultural responses among practitioners are proliferating, including mockery of technocapitalists and technocapitalism, rehabilitation of Luddism, interest in organized labour, and endorsement of alternate systems including anarchism and communism. Whether software practitioners will form an organized enough response to decisively influence the crises that beset them (and, often through their products, the wider world) remains to be seen. But heightened critical attention should be paid to this centrally-located population of technosocial actors in their new and volatile state.",
+                "authors": [
+                  "Shahpour Akhavi"
+                ],
+                "published": "2026-06-18T15:11:37Z",
+                "updated": "2026-06-18T15:11:37Z",
+                "url": "http://arxiv.org/abs/2606.30667v1",
+                "pdf_url": "https://arxiv.org/pdf/2606.30667v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.CY",
+                "categories": [
+                  "cs.CY"
+                ]
+              },
+              {
+                "arxiv_id": "2510.26899v5",
+                "title": "How Similar Are Grokipedia and Wikipedia? A Multi-Dimensional Textual and Structural Comparison",
+                "summary": "The launch of Grokipedia, an AI-generated encyclopedia developed by Elon Musk's xAI, was presented as a response to perceived ideological and structural biases in Wikipedia, aiming to produce \"truthful\" entries using the Grok large language model. Yet whether an AI-driven alternative can escape the biases and limitations of human-edited platforms remains unclear. This study conducts a large-scale computational comparison of 17,790 matched article pairs from the 20,000 most-edited English Wikipedia pages. Using metrics spanning lexical richness, readability, reference density, structural features, and semantic similarity, we assess how closely the two platforms align in form and substance. We find that Grokipedia articles are substantially longer and contain significantly fewer references per word. Moreover, Grokipedia's content divides into two distinct groups: one that remains semantically and stylistically aligned with Wikipedia, and another that diverges sharply. Among the dissimilar articles, we observe a systematic rightward shift in the political bias of frequently cited news media sources, concentrated primarily in entries related to history and religion, and literature and art. More broadly, the findings indicate that AI-generated encyclopedic content departs from established editorial norms, favoring narrative expansion over citation-based verification, raising questions about transparency, provenance, and the governance of knowledge in automated information systems.",
+                "authors": [
+                  "Taha Yasseri",
+                  "Saeedeh Mohammadi"
+                ],
+                "published": "2025-10-30T18:04:46Z",
+                "updated": "2026-04-10T13:08:56Z",
+                "url": "http://arxiv.org/abs/2510.26899v5",
+                "pdf_url": "https://arxiv.org/pdf/2510.26899v5",
+                "source": "arxiv.org",
+                "primary_category": "cs.CY",
+                "categories": [
+                  "cs.CY",
+                  "cs.AI",
+                  "cs.SI"
+                ]
+              },
+              {
+                "arxiv_id": "2512.06129v2",
+                "title": "Rabble-Rousers in the New King's Court: Algorithmic Effects on Account Visibility in Pre-X Twitter",
+                "summary": "Algorithmic effects on social media platforms have come under recent scrutiny, with several studies reporting that right-leaning accounts tend to receive more exposure. In this paper, we expand upon this body of work using data collected from user feeds after Twitter's change of ownership but before its re-branding to X. We replicate findings from prior work regarding the increased exposure of right-leaning accounts to wider audiences in algorithmically curated compared to reverse-chronological feeds, and, crucially, we further unpack this effect to illuminate what correlated (and did not correlate) with these differences. Our results reveal that right-leaning accounts benefited not necessarily due to their political affiliation, but likely because they behaved in ways associated with algorithmic rewards; namely, posting more agitating content and receiving attention from the platform's owner, Elon Musk, who was the most central network account. We also demonstrate that legacy-verified accounts, like businesses and government officials, received less exposure in the algorithmic feed compared to non-verified or Twitter Blue-verified accounts. We discuss implications of these findings for the intersection between behavioral incentives for algorithmic reach and the health of online discourse.",
+                "authors": [
+                  "Alexandros Efstratiou",
+                  "Kayla Duskin",
+                  "Kate Starbird",
+                  "Emma Spiro"
+                ],
+                "published": "2025-12-05T20:15:29Z",
+                "updated": "2026-03-18T00:08:26Z",
+                "url": "http://arxiv.org/abs/2512.06129v2",
+                "pdf_url": "https://arxiv.org/pdf/2512.06129v2",
+                "source": "arxiv.org",
+                "primary_category": "cs.SI",
+                "categories": [
+                  "cs.SI"
+                ]
+              },
+              {
+                "arxiv_id": "2603.08271v1",
+                "title": "Prototype-Guided Concept Erasure in Diffusion Models",
+                "summary": "Concept erasure is extensively utilized in image generation to prevent text-to-image models from generating undesired content. Existing methods can effectively erase narrow concepts that are specific and concrete, such as distinct intellectual properties (e.g. Pikachu) or recognizable characters (e.g. Elon Musk). However, their performance degrades on broad concepts such as ``sexual'' or ``violent'', whose wide scope and multi-faceted nature make them difficult to erase reliably. To overcome this limitation, we exploit the model's intrinsic embedding geometry to identify latent embeddings that encode a given concept. By clustering these embeddings, we derive a set of concept prototypes that summarize the model's internal representations of the concept, and employ them as negative conditioning signals during inference to achieve precise and reliable erasure. Extensive experiments across multiple benchmarks show that our approach achieves substantially more reliable removal of broad concepts while preserving overall image quality, marking a step towards safer and more controllable image generation.",
+                "authors": [
+                  "Yuze Cai",
+                  "Jiahao Lu",
+                  "Hongxiang Shi",
+                  "Yichao Zhou",
+                  "Hong Lu"
+                ],
+                "published": "2026-03-09T11:42:26Z",
+                "updated": "2026-03-09T11:42:26Z",
+                "url": "http://arxiv.org/abs/2603.08271v1",
+                "pdf_url": "https://arxiv.org/pdf/2603.08271v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.CV",
+                "categories": [
+                  "cs.CV"
+                ]
+              },
+              {
+                "arxiv_id": "2602.19845v1",
+                "title": "I Dropped a Neural Net",
+                "summary": "A recent Dwarkesh Patel podcast with John Collison and Elon Musk featured an interesting puzzle from Jane Street: they trained a neural net, shuffled all 96 layers, and asked to put them back in order. Given unlabelled layers of a Residual Network and its training dataset, we recover the exact ordering of the layers. The problem decomposes into pairing each block's input and output projections ($48!$ possibilities) and ordering the reassembled blocks ($48!$ possibilities), for a combined search space of $(48!)^2 \\approx 10^{122}$, which is more than the atoms in the observable universe. We show that stability conditions during training like dynamic isometry leave the product $W_{\\text{out}} W_{\\text{in}}$ for correctly paired layers with a negative diagonal structure, allowing us to use diagonal dominance ratio as a signal for pairing. For ordering, we seed-initialize with a rough proxy such as delta-norm or $\\|W_{\\text{out}}\\|_F$ then hill-climb to zero mean squared error.",
+                "authors": [
+                  "Hyunwoo Park"
+                ],
+                "published": "2026-02-23T13:49:05Z",
+                "updated": "2026-02-23T13:49:05Z",
+                "url": "http://arxiv.org/abs/2602.19845v1",
+                "pdf_url": "https://arxiv.org/pdf/2602.19845v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.LG",
+                "categories": [
+                  "cs.LG"
+                ]
+              }
+            ],
+            "rate_limit_note": "arXiv may return 429 if called too frequently; this tool waits at least 3 seconds between requests in-process."
+          }
+        }
+      ],
+      "ended_at": "2026-07-29T12:37:29",
+      "elapsed_ms": 17036
+    }
+  ]
+}
