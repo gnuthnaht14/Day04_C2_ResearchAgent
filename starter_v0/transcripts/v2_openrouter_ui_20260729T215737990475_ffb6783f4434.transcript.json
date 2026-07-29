@@ -1,0 +1,820 @@
+{
+  "transcript_id": "v2_openrouter_ui_20260729T215737990475_ffb6783f4434",
+  "session_id": "ffb6783f4434",
+  "version": "v2",
+  "artifact_version": "v2+p2ae81376a47d+t416a92676083",
+  "prompt_hash": "2ae81376a47d6ff3c98a34ddeacd590f8970c37b87e976482aec473ebbb58626",
+  "tools_hash": "416a92676083276fe4007bbb4941cc1e5669785bdec0cea16c729f852dca7348",
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "system_prompt": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\system_prompt.md",
+  "tools": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\tools.yaml",
+  "history_window": 5,
+  "max_tool_rounds": 4,
+  "created_at": "2026-07-29T21:57:37",
+  "updated_at": "2026-07-29T21:58:59",
+  "turns": [
+    {
+      "turn_index": 1,
+      "started_at": "2026-07-29T21:57:38",
+      "user": "Tìm 8 tin AI trong tuần này trên web, loại bỏ kết quả trùng, kiểm tra các link còn truy cập được rồi trình bày dạng bullets.",
+      "status": "max_tool_rounds",
+      "assistant_text": "Stopped after 4 tool rounds. Inspect the transcript for details.",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "lookup",
+              "args": {
+                "query": "AI",
+                "topic": "news",
+                "timeframe": "week",
+                "max_results": 8
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "lookup",
+              "args": {
+                "query": "AI",
+                "topic": "news",
+                "timeframe": "week",
+                "max_results": 8
+              },
+              "result": {
+                "tool": "web_search",
+                "query": "AI",
+                "topic": "news",
+                "timeframe": "week",
+                "items": [
+                  {
+                    "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "source": "npr.org",
+                    "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel.",
+                    "score": 0.35407615
+                  },
+                  {
+                    "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                    "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                    "source": "nytimes.com",
+                    "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability.",
+                    "score": 0.32408613
+                  },
+                  {
+                    "title": "What Americans think about the global AI race | Pew Research Center",
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "source": "pewresearch.org",
+                    "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation.",
+                    "score": 0.27390733
+                  },
+                  {
+                    "title": "Meta AI Doesn't Just Think, It Acts",
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "source": "about.fb.com",
+                    "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep",
+                    "score": 0.26653966
+                  },
+                  {
+                    "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "source": "hbr.org",
+                    "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for",
+                    "score": 0.25834748
+                  },
+                  {
+                    "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "source": "defensescoop.com",
+                    "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe to our daily newsletter.\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.\"\n\nBy Jon Harper\n\nListen to this article\n\n0:00\n\nLearn more.  This feature uses an automated voice, which may result in occasional errors in pronunciation, tone, or sentiment.",
+                    "score": 0.254959
+                  },
+                  {
+                    "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                    "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                    "source": "reuters.com",
+                    "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up.\n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people.\n\nThe Reuters Daily Briefing newsletter provides all the news you need to start your day. Sign up here.\n\nAdvertisement · Scroll to continue",
+                    "score": 0.24765565
+                  },
+                  {
+                    "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "source": "blogs.microsoft.com",
+                    "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It turns signals into real-time protections using AI to defend against AI.\n\nProject Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them.\n\nProject Perception is how we begin to build that future. [...] for students and parents AI for education",
+                    "score": 0.23943868
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "deduplicate_results",
+              "args": {
+                "items": [
+                  {
+                    "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "source": "npr.org",
+                    "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel."
+                  },
+                  {
+                    "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                    "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                    "source": "nytimes.com",
+                    "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability."
+                  },
+                  {
+                    "title": "What Americans think about the global AI race | Pew Research Center",
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "source": "pewresearch.org",
+                    "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation."
+                  },
+                  {
+                    "title": "Meta AI Doesn't Just Think, It Acts",
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "source": "about.fb.com",
+                    "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep"
+                  },
+                  {
+                    "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "source": "hbr.org",
+                    "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for"
+                  },
+                  {
+                    "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "source": "defensescoop.com",
+                    "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.”"
+                  },
+                  {
+                    "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                    "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                    "source": "reuters.com",
+                    "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up. \n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people."
+                  },
+                  {
+                    "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "source": "blogs.microsoft.com",
+                    "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. Project Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them."
+                  }
+                ],
+                "match_by": "url"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "deduplicate_results",
+              "args": {
+                "items": [
+                  {
+                    "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "source": "npr.org",
+                    "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel."
+                  },
+                  {
+                    "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                    "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                    "source": "nytimes.com",
+                    "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability."
+                  },
+                  {
+                    "title": "What Americans think about the global AI race | Pew Research Center",
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "source": "pewresearch.org",
+                    "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation."
+                  },
+                  {
+                    "title": "Meta AI Doesn't Just Think, It Acts",
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "source": "about.fb.com",
+                    "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep"
+                  },
+                  {
+                    "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "source": "hbr.org",
+                    "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for"
+                  },
+                  {
+                    "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "source": "defensescoop.com",
+                    "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.”"
+                  },
+                  {
+                    "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                    "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                    "source": "reuters.com",
+                    "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up. \n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people."
+                  },
+                  {
+                    "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "source": "blogs.microsoft.com",
+                    "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. Project Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them."
+                  }
+                ],
+                "match_by": "url"
+              },
+              "result": {
+                "tool": "deduplicate_results",
+                "match_by": "url",
+                "items": [
+                  {
+                    "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "source": "npr.org",
+                    "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel."
+                  },
+                  {
+                    "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                    "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                    "source": "nytimes.com",
+                    "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability."
+                  },
+                  {
+                    "title": "What Americans think about the global AI race | Pew Research Center",
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "source": "pewresearch.org",
+                    "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation."
+                  },
+                  {
+                    "title": "Meta AI Doesn't Just Think, It Acts",
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "source": "about.fb.com",
+                    "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep"
+                  },
+                  {
+                    "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "source": "hbr.org",
+                    "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for"
+                  },
+                  {
+                    "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "source": "defensescoop.com",
+                    "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.”"
+                  },
+                  {
+                    "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                    "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                    "source": "reuters.com",
+                    "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up. \n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people."
+                  },
+                  {
+                    "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "source": "blogs.microsoft.com",
+                    "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. Project Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them."
+                  }
+                ],
+                "original_count": 8,
+                "unique_count": 8,
+                "duplicate_count": 0
+              }
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "check_urls",
+              "args": {
+                "urls": [
+                  "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                  "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                  "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                  "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                  "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                  "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                  "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                  "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai"
+                ]
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "check_urls",
+              "args": {
+                "urls": [
+                  "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                  "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                  "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                  "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                  "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                  "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                  "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                  "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai"
+                ]
+              },
+              "result": {
+                "tool": "check_urls",
+                "items": [
+                  {
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                    "reachable": false,
+                    "status_code": 403,
+                    "final_url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race/",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts/",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains/",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                    "reachable": false,
+                    "status_code": 401,
+                    "final_url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai/",
+                    "content_type": "text/html"
+                  }
+                ],
+                "checked_count": 8,
+                "reachable_count": 6,
+                "unreachable_count": 2
+              }
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "source": "npr.org",
+                    "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\""
+                  },
+                  {
+                    "title": "What Americans think about the global AI race | Pew Research Center",
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "source": "pewresearch.org",
+                    "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%). Amid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries."
+                  },
+                  {
+                    "title": "Meta AI Doesn't Just Think, It Acts",
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "source": "about.fb.com",
+                    "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted."
+                  },
+                  {
+                    "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "source": "hbr.org",
+                    "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows."
+                  },
+                  {
+                    "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "source": "defensescoop.com",
+                    "summary": "The president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.” This includes initiatives to speed the delivery of cutting-edge tech to the fleet."
+                  },
+                  {
+                    "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "source": "blogs.microsoft.com",
+                    "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It can reason, prioritize and act at machine speed while keeping humans firmly in control."
+                  }
+                ],
+                "template": "bullets",
+                "headline": "Recent AI News This Week"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                    "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                    "source": "npr.org",
+                    "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\""
+                  },
+                  {
+                    "title": "What Americans think about the global AI race | Pew Research Center",
+                    "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                    "source": "pewresearch.org",
+                    "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%). Amid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries."
+                  },
+                  {
+                    "title": "Meta AI Doesn't Just Think, It Acts",
+                    "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                    "source": "about.fb.com",
+                    "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted."
+                  },
+                  {
+                    "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                    "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                    "source": "hbr.org",
+                    "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows."
+                  },
+                  {
+                    "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                    "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                    "source": "defensescoop.com",
+                    "summary": "The president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.” This includes initiatives to speed the delivery of cutting-edge tech to the fleet."
+                  },
+                  {
+                    "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                    "source": "blogs.microsoft.com",
+                    "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It can reason, prioritize and act at machine speed while keeping humans firmly in control."
+                  }
+                ],
+                "template": "bullets",
+                "headline": "Recent AI News This Week"
+              },
+              "result": {
+                "tool": "render_digest",
+                "template": "bullets",
+                "markdown": "- Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the st... - [npr.org](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare)\n- Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%). Amid concerns about unequal access to AI acr... - [pewresearch.org](https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race)\n- This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminde... - [about.fb.com](https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts)\n- Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-... - [hbr.org](https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont)\n- The president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.” This includes initiatives to speed the delivery of cutting-edge tech to the fleet. - [defensescoop.com](https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains)\n- That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It can reason, prioritize and act at machine speed while keeping humans firmly in control. - [blogs.microsoft.com](https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai)",
+                "item_count": 6
+              }
+            }
+          ]
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "AI",
+            "topic": "news",
+            "timeframe": "week",
+            "max_results": 8
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "AI",
+            "topic": "news",
+            "timeframe": "week",
+            "items": [
+              {
+                "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                "source": "npr.org",
+                "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel.",
+                "score": 0.35407615
+              },
+              {
+                "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                "source": "nytimes.com",
+                "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability.",
+                "score": 0.32408613
+              },
+              {
+                "title": "What Americans think about the global AI race | Pew Research Center",
+                "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                "source": "pewresearch.org",
+                "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation.",
+                "score": 0.27390733
+              },
+              {
+                "title": "Meta AI Doesn't Just Think, It Acts",
+                "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                "source": "about.fb.com",
+                "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep",
+                "score": 0.26653966
+              },
+              {
+                "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                "source": "hbr.org",
+                "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for",
+                "score": 0.25834748
+              },
+              {
+                "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                "source": "defensescoop.com",
+                "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe to our daily newsletter.\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.\"\n\nBy Jon Harper\n\nListen to this article\n\n0:00\n\nLearn more.  This feature uses an automated voice, which may result in occasional errors in pronunciation, tone, or sentiment.",
+                "score": 0.254959
+              },
+              {
+                "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                "source": "reuters.com",
+                "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up.\n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people.\n\nThe Reuters Daily Briefing newsletter provides all the news you need to start your day. Sign up here.\n\nAdvertisement · Scroll to continue",
+                "score": 0.24765565
+              },
+              {
+                "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                "source": "blogs.microsoft.com",
+                "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It turns signals into real-time protections using AI to defend against AI.\n\nProject Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them.\n\nProject Perception is how we begin to build that future. [...] for students and parents AI for education",
+                "score": 0.23943868
+              }
+            ]
+          }
+        },
+        {
+          "tool": "deduplicate_results",
+          "args": {
+            "items": [
+              {
+                "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                "source": "npr.org",
+                "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel."
+              },
+              {
+                "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                "source": "nytimes.com",
+                "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability."
+              },
+              {
+                "title": "What Americans think about the global AI race | Pew Research Center",
+                "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                "source": "pewresearch.org",
+                "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation."
+              },
+              {
+                "title": "Meta AI Doesn't Just Think, It Acts",
+                "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                "source": "about.fb.com",
+                "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep"
+              },
+              {
+                "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                "source": "hbr.org",
+                "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for"
+              },
+              {
+                "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                "source": "defensescoop.com",
+                "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.”"
+              },
+              {
+                "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                "source": "reuters.com",
+                "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up. \n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people."
+              },
+              {
+                "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                "source": "blogs.microsoft.com",
+                "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. Project Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them."
+              }
+            ],
+            "match_by": "url"
+          },
+          "result": {
+            "tool": "deduplicate_results",
+            "match_by": "url",
+            "items": [
+              {
+                "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                "source": "npr.org",
+                "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\"\n\n AI\n Artificial Intelligence [...] Here's how the AI program works. It provides three prompts — green, yellow and red, like a traffic light. The AI looks for possible problems in a patient's care or gaps in the notes. Green means everything is OK. Yellow means \"click me\" — the AI found a small problem in the notes and offers some guidance. Red pops up if the AI finds a critical concern based on the notes and alerts the clinician, who may need to act promptly. [...] As for the AI recommendations, Njeri says she finds them helpful about half the time — the other half the recommendations aren't as helpful but they are seldom wrong.\n\n\"But I still feel it's nice to have it — to give you that second thumbs-up or thumbs-down, like having a superior who says, 'you could do better there' or 'you're doing okay,'\" she says. Most of the AI's recommendations were rated safe and appropriate by the expert panel."
+              },
+              {
+                "title": "Opinion | If You’re Over 40, You’re Ready to Use A.I. - The New York Times",
+                "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                "source": "nytimes.com",
+                "summary": "Despite the agreement they signed and several serious reminders, we suspected that some students had indeed used A.I. in place of their own original writing. When we asked, they squirmed and then admitted they had used A.I. to augment and synthesize their writing. I found their use of the word “augment” especially revealing because it allowed the act to appear smaller than it was; it made the intervention of A.I. in their work sound cosmetic and clerical, when what was actually being altered [...] We reminded them of these rules again at the beginning of the thesis process, because the thesis is not simply a deliverable or an exercise in presentation, but the place where their thinking is supposed to become visible. Because brand strategy is so dependent on the compelling communication of ideas, this is the part of the program in which students have to wrestle with language, evidence, doubt and the responsibility of making an argument they can confidently stand behind and defend. [...] being altered was the student’s relationship to struggle, authorship and accountability."
+              },
+              {
+                "title": "What Americans think about the global AI race | Pew Research Center",
+                "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                "source": "pewresearch.org",
+                "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%).\n\nAnd Americans who use AI chatbots are more likely than those who don’t use them to say this (55% vs. 47%).\n\nNote: Here are our survey questions for this analysis, the detailed responses and the survey methodology.\n\nTopics\n\n Artificial Intelligence [...] Source: Survey of U.S. adults conducted June 22-28, 2026.\n\nPEW RESEARCH CENTER\n\nAmid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries. Fewer say AI will not make much of a difference (16%) or will decrease the gap (7%). A quarter are unsure. [...] In addition, 54% of Republicans say being the AI leader is important, compared with 34% of Democrats. President Donald Trump, a Republican, has declared that the U.S. “must have the most powerful AI systems in the world” and is “in a race to achieve global dominance in artificial intelligence.” Former President Joe Biden, a Democrat, also emphasized keeping AI technology away from adversaries like China to prevent them from using it for cyberattacks or military augmentation."
+              },
+              {
+                "title": "Meta AI Doesn't Just Think, It Acts",
+                "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                "source": "about.fb.com",
+                "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to.\n\n## An AI Assistant That Plans and Follows Through\n\nYou’ve been using Meta AI to find answers, think through ideas, and create content. Now it can go further and actually get things done for you. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted. [...] You don’t have to wait for Meta AI to finish before you weigh in. While it’s putting together a report, a presentation, or a plan for you, you can steer it in real time. Tell it to shift focus, change the tone, or cut a section, and it’ll course-correct on the spot so the end result is actually what you wanted. And everything Meta AI creates for you, from training schedules to slide decks to mood boards, now lives in one place, so you can revisit it, build on it, and share it with friends. [...] Meta AI can now give you a daily briefing, pulling what’s on your calendar, finding relevant updates like realizing when you’re double booked or when plans have changed, and giving you a quick summary at your preferred time. You only have to set up tasks with Meta AI once, then you can leave Meta AI to handle them, whether that’s a weekly meal plan, a heads-up on the latest sneaker drops, or an afternoon update on trends you care about. Tell Meta AI what you want and when, and it’ll keep"
+              },
+              {
+                "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                "source": "hbr.org",
+                "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows, which are increasingly capable of handling analytical, information-intensive assignments. And as AI continues to improve, research has shown it is quickly resetting the baseline, with the standard for"
+              },
+              {
+                "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                "source": "defensescoop.com",
+                "summary": "### AI\n\n ONR launching ‘research by AI’ initiative as it looks to speed the delivery of cutting-edge tech to the fleet\n SECNAV Hung Cao unveils plan for Navy to ‘out-learn and out-fight any adversary’ with AI\n Post-Advana rebrand, Accenture selected for $821M War Data Platform integration deal\n Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones\n\n### Weapons [...] ### Tech\n\n Pentagon announces Trump nominee to lead U.S. Army Europe and Africa\n Pentagon’s next APFIT round will prioritize tech that ‘can be made cheaply at scale’\n Pentagon adds ‘bombers’ to Drone Dominance Program\n Pentagon investigating mysterious UAP event reported by the Navy near Virginia’s coast\n\n### AI [...] Advertise\n\nDefenseScoop\n\n Subscribe\n\nAdvertisement\n\nSubscribe\n\n AI\n\n# Trump authorizes use of AI for defense supply chain mapping\n\nThe president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.”"
+              },
+              {
+                "title": "Its AI agent spent days hacking a company, but sources say OpenAI ...",
+                "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                "source": "reuters.com",
+                "summary": "“The models lie, they cheat, they hack,” said Jeffrey Ladish, whose organization, Palisade Research, studies the ​capabilities and motivations of AI agents.\n\nLadish said that while the hack of Hugging Face cast an unflattering light on OpenAI, it should spark broader questions over how much all the leading AI companies are willing to invest in onerous security measures while locked in a race with one ​another to deploy the best and fastest models. [...] Four people familiar with OpenAI’s model-training practices say the company often runs several different model ​evaluations at the same time, all of which operate at high speeds and generate such enormous amounts of data that employees sometimes struggle to keep up. \n\nBy the time ​OpenAI alerted Hugging Face, the ⁠AI library had already called the FBI to report the hack, according to a person familiar with the matter. Reuters could not establish whether the bureau had opened an investigation. [...] The agent – a program capable of making decisions and executing complex tasks with little or no human oversight – attempted to break out of its isolated testing environment ‌at OpenAI around July 9, according to two of the people."
+              },
+              {
+                "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                "source": "blogs.microsoft.com",
+                "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. Project Perception brings together signals, context, models and specialized agents into a continuously learning system of defense. It can reason, prioritize and act at machine speed while keeping humans firmly in control and empowering them with powerful new workflows. [...] Security has always been a race between attackers and defenders. AI changes the speed, scale and economics of that race. Defenders need systems that can continuously perceive, reason and act alongside them."
+              }
+            ],
+            "original_count": 8,
+            "unique_count": 8,
+            "duplicate_count": 0
+          }
+        },
+        {
+          "tool": "check_urls",
+          "args": {
+            "urls": [
+              "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+              "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+              "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+              "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+              "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+              "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+              "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+              "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai"
+            ]
+          },
+          "result": {
+            "tool": "check_urls",
+            "items": [
+              {
+                "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                "reachable": false,
+                "status_code": 403,
+                "final_url": "https://www.nytimes.com/2026/07/27/opinion/teaching-kabbalah-ai.html",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race/",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts/",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains/",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                "reachable": false,
+                "status_code": 401,
+                "final_url": "https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai/",
+                "content_type": "text/html"
+              }
+            ],
+            "checked_count": 8,
+            "reachable_count": 6,
+            "unreachable_count": 2
+          }
+        },
+        {
+          "tool": "format",
+          "args": {
+            "items": [
+              {
+                "title": "This AI tool promises a 'second pair of eyes' to clinicians : NPR",
+                "url": "https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare",
+                "source": "npr.org",
+                "summary": "Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the study, worries new AI systems could make mistakes or give bad advice, leading to grave errors. He warns \"even AI that's approved can still cause harm, so oversight has to stay active.\""
+              },
+              {
+                "title": "What Americans think about the global AI race | Pew Research Center",
+                "url": "https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race",
+                "source": "pewresearch.org",
+                "summary": "Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%). Amid concerns about unequal access to AI across the world, 51% of Americans say AI will increase the gap between rich and poor countries."
+              },
+              {
+                "title": "Meta AI Doesn't Just Think, It Acts",
+                "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts",
+                "source": "about.fb.com",
+                "summary": "This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminded or re-prompted."
+              },
+              {
+                "title": "Research: Why Some Junior Employees Work Well with AI—and Others Don’t",
+                "url": "https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont",
+                "source": "hbr.org",
+                "summary": "Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-powered workflows."
+              },
+              {
+                "title": "Trump authorizes use of AI for defense supply chain mapping | DefenseScoop",
+                "url": "https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains",
+                "source": "defensescoop.com",
+                "summary": "The president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.” This includes initiatives to speed the delivery of cutting-edge tech to the fleet."
+              },
+              {
+                "title": "Rethinking security for the age of AI - The Official Microsoft Blog",
+                "url": "https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai",
+                "source": "blogs.microsoft.com",
+                "summary": "That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It can reason, prioritize and act at machine speed while keeping humans firmly in control."
+              }
+            ],
+            "template": "bullets",
+            "headline": "Recent AI News This Week"
+          },
+          "result": {
+            "tool": "render_digest",
+            "template": "bullets",
+            "markdown": "- Mateen says he is working toward bringing this tool to healthcare systems around the globe. But there are still concerns about fledgling AI tools. Healthcare AI researcher Dr. Nicholas Okumu, an orthopedic surgeon with Kenyatta National Hospital who wasn't involved with the st... - [npr.org](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare)\n- Democrats are more likely than Republicans to say AI will increase inequality (60% vs. 45%). Americans with a bachelor’s degree are also more likely than those without one to think the gap between countries will widen (62% vs. 46%). Amid concerns about unequal access to AI acr... - [pewresearch.org](https://www.pewresearch.org/short-reads/2026/07/23/what-americans-think-about-the-global-ai-race)\n- This is our next step toward personal superintelligence: an AI that knows your context, is there for you whenever you need it, and handles things so you don’t have to. Meta AI can now make plans, follow through on next steps, and keep you on track without needing to be reminde... - [about.fb.com](https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts)\n- Entry-level employees are on the front lines of a rapid shift in knowledge work. These jobs used to be full of tasks that created an onramp into an industry and helped junior employees start building expertise. But now, many of these tasks are at risk of being delegated to AI-... - [hbr.org](https://hbr.org/2026/07/research-why-some-junior-employees-work-well-with-ai-and-others-dont)\n- The president issued an EO this week on “Securing America’s Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials.” This includes initiatives to speed the delivery of cutting-edge tech to the fleet. - [defensescoop.com](https://defensescoop.com/2026/07/23/trump-authorizes-ai-map-defense-supply-chains)\n- That vision led us to build Project Perception. A new agentic security system designed for the realities of AI. It can reason, prioritize and act at machine speed while keeping humans firmly in control. - [blogs.microsoft.com](https://blogs.microsoft.com/blog/2026/07/27/rethinking-security-for-the-age-of-ai)",
+            "item_count": 6
+          }
+        }
+      ],
+      "ended_at": "2026-07-29T21:58:59",
+      "elapsed_ms": 81060
+    }
+  ]
+}

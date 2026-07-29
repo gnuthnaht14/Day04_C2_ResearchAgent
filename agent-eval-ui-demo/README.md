@@ -11,7 +11,7 @@ Từ thư mục gốc repository trên Windows PowerShell:
 ```powershell
 cd starter_v0
 .\.venv\Scripts\Activate.ps1
-python app.py --provider openai --version v2
+python app.py --provider openrouter --version v2
 ```
 
 Mở `http://127.0.0.1:8501`. Không mở `index.html` trực tiếp vì
