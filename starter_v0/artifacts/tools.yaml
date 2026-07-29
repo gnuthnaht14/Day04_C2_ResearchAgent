@@ -1,59 +1,52 @@
-# starter_v0 — tool declarations (intentionally vague).
-# Names and descriptions here are a rough first draft. Routing rules, name->handle
-# mapping, arg conventions (news/timeframe/Top), and the send-confirmation boundary
-# are NOT spelled out anywhere yet. Your job is to make these declarations + the
-# system prompt good enough that the agent routes correctly on the eval.
-#
-# If you rename a tool, keep the name in sync across:
-#   this file  ->  tools/__init__.py (TOOL_FUNCTIONS)  ->  data/eval_base.json + data/eval_research_extension.json
+# starter_v0 — tool declarations (optimized for v3).
 tools:
   # ---------------- Core tools ----------------
   - name: clarify
-    description: "Gửi một câu hỏi cho người dùng."
+    description: "Hỏi lại người dùng. Dùng response_type='text' khi cần bổ sung thông tin thiếu (bắt buộc truyền tham số response_type='text'). Dùng response_type='yes_no' khi cần xin xác nhận trước khi đăng/gửi bài."
     parameters:
       type: object
       properties:
-        question: {type: string, default: "", description: "Câu hỏi"}
-        response_type: {type: string, enum: [text, yes_no, choice], default: "text", description: "Kiểu trả lời"}
+        question: {type: string, default: "", description: "Câu hỏi rõ ràng cho người dùng"}
+        response_type: {type: string, enum: [text, yes_no, choice], default: "text", description: "Kiểu trả lời (luôn khai báo rõ text hoặc yes_no)"}
         options: {type: array, default: [], items: {type: string}, description: "Các lựa chọn"}
-      required: [question]
+      required: [question, response_type]
 
   - name: timeline
-    description: "Lấy các bài đăng gần đây."
+    description: "Lấy các bài đăng gần đây của MỘT TÀI KHOẢN CỤ THỂ. Ánh xạ handle người nổi tiếng: Andrej Karpathy -> 'karpathy', Sam Altman -> 'sama', Elon Musk -> 'elonmusk'. Tham số screenname CHỈ chứa handle, KHÔNG được chứa ký tự '@' ở đầu."
     parameters:
       type: object
       properties:
-        screenname: {type: string, default: "", description: "Tên tài khoản"}
+        screenname: {type: string, default: "", description: "Tên tài khoản/handle (ví dụ: 'karpathy', 'sama', 'elonmusk', không có @)"}
         limit: {type: integer, default: 5, description: "Số lượng"}
       required: [screenname]
 
   - name: social_search
-    description: "Tìm trên mạng xã hội."
+    description: "Tìm kiếm các bài đăng trên mạng xã hội (tweets) theo từ khóa tìm kiếm chung khi không chỉ định tài khoản cụ thể."
     parameters:
       type: object
       properties:
-        query: {type: string, default: "", description: "Từ khóa"}
+        query: {type: string, default: "", description: "Từ khóa tìm kiếm"}
         search_type: {type: string, enum: [Latest, Top], default: "Latest", description: "Cách sắp xếp"}
         limit: {type: integer, default: 5, description: "Số lượng"}
       required: [query]
 
   - name: lookup
-    description: "Tra cứu thông tin trên internet."
+    description: "Tra cứu thông tin hoặc tin tức trên internet. Khi tìm tin tức (topic='news'), tham số query CHỈ chứa từ khóa cốt lõi (ví dụ: 'AI' hoặc 'robotics'), KHÔNG được nối thêm chữ 'news' vào query."
     parameters:
       type: object
       properties:
-        query: {type: string, default: "", description: "Truy vấn"}
-        topic: {type: string, enum: [general, news], default: "general", description: "Phân loại"}
+        query: {type: string, default: "", description: "Từ khóa cốt lõi (không thêm từ 'news')"}
+        topic: {type: string, enum: [general, news], default: "general", description: "Phân loại tra cứu"}
         timeframe: {type: string, enum: [day, week, month, year], default: "week", description: "Khoảng thời gian"}
         max_results: {type: integer, default: 5, description: "Số kết quả"}
       required: [query]
 
   - name: fetch
-    description: "Lấy nội dung từ một địa chỉ."
+    description: "Lấy nội dung chi tiết từ một địa chỉ URL cụ thể được cung cấp."
     parameters:
       type: object
       properties:
-        url: {type: string, default: "", description: "Địa chỉ"}
+        url: {type: string, default: "", description: "Địa chỉ URL"}
       required: [url]
 
   - name: format
@@ -79,7 +72,7 @@ tools:
 
   # ---------------- Bonus tools ----------------
   - name: send
-    description: "Gửi một đoạn văn bản đi."
+    description: "Gửi một đoạn văn bản/bản tin lên Telegram. CHỈ GỬI sau khi người dùng đã xác nhận đồng ý (qua clarify yes_no)."
     parameters:
       type: object
       properties:
