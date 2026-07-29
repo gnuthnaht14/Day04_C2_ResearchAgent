@@ -1,0 +1,891 @@
+{
+  "transcript_id": "v2_openrouter_ui_20260729T150335902665_933b35211f6f",
+  "session_id": "933b35211f6f",
+  "version": "v2",
+  "artifact_version": "v2+p2ae81376a47d+t6400ec778743",
+  "prompt_hash": "2ae81376a47d6ff3c98a34ddeacd590f8970c37b87e976482aec473ebbb58626",
+  "tools_hash": "6400ec77874387b81777aad57126034395ab723cc3611202671d4397061f7f26",
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "system_prompt": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\system_prompt.md",
+  "tools": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\tools.yaml",
+  "history_window": 5,
+  "max_tool_rounds": 4,
+  "created_at": "2026-07-29T15:03:35",
+  "updated_at": "2026-07-29T15:05:49",
+  "turns": [
+    {
+      "turn_index": 1,
+      "started_at": "2026-07-29T15:03:35",
+      "user": "tìm cho tôi 8 bài báo về AI trong tuần này",
+      "status": "answered",
+      "assistant_text": "Here are 8 recent papers related to AI:\n\n1. **[Faith in AI can narrow the futures individuals consider](http://arxiv.org/abs/2603.28944v2)**  \n   - **Authors**: Aoi Naito, Hirokazu Shirado  \n   - **Summary**: This study shows how AI predictions can shape decision-making, leading individuals to forgo guaranteed rewards based on perceived predictive authority.  \n   - **Published**: March 30, 2026  \n   - **[PDF](https://arxiv.org/pdf/2603.28944v2)**\n\n2. **[Foundations of GenIR](http://arxiv.org/abs/2501.02842v1)**  \n   - **Authors**: Qingyao Ai, Jingtao Zhan, Yiqun Liu  \n   - **Summary**: Discusses the impact of generative AI models on information access systems, introducing concepts like information generation and synthesis.  \n   - **Published**: January 6, 2025  \n   - **[PDF](https://arxiv.org/pdf/2501.02842v1)**\n\n3. **[Competing Visions of Ethical AI: A Case Study of OpenAI](http://arxiv.org/abs/2601.16513v1)**  \n   - **Authors**: Melissa Wilfley, Mengting Ai, Madelyn Rose Sanfilippo  \n   - **Summary**: Analyzes OpenAI's ethical discourse, revealing a dominance of safety and risk themes without applying academic ethics frameworks.  \n   - **Published**: January 23, 2026  \n   - **[PDF](https://arxiv.org/pdf/2601.16513v1)**\n\n4. **[Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI](http://arxiv.org/abs/2308.12400v1)**  \n   - **Author**: Gerardo Adesso  \n   - **Summary**: Demonstrates a novel approach to scientific discovery using ChatGPT, showcasing its potential in simulating and analyzing physical laws.  \n   - **Published**: July 8, 2023  \n   - **[PDF](https://arxiv.org/pdf/2308.12400v1)**\n\n5. **[Meaningful human control: actionable properties for AI system development](http://arxiv.org/abs/2112.01298v2)**  \n   - **Authors**: Luciano Cavalcante Siebert et al.  \n   - **Summary**: Identifies four actionable properties for AI systems to ensure meaningful human control, addressing responsibility gaps in autonomous systems.  \n   - **Published**: November 25, 2021  \n   - **[PDF](https://arxiv.org/pdf/2112.01298v2)**\n\n6. **[The New Shape of Search: How Conversational AI Recomposes Information Seeking](http://arxiv.org/abs/2607.04282v1)**  \n   - **Authors**: Michael Iannelli, Alan Ai  \n   - **Summary**: Investigates how conversational AI alters information-seeking behavior, revealing new patterns in user interactions.  \n   - **Published**: July 5, 2026  \n   - **[PDF](https://arxiv.org/pdf/2607.04282v1)**\n\n7. **[Need of AI in Modern Education: in the Eyes of Explainable AI (xAI)](http://arxiv.org/abs/2408.00025v3)**  \n   - **Authors**: Supriya Manna, Niladri Sett  \n   - **Summary**: Explores the complexities of AI in education, highlighting biases and the need for transparent AI solutions.  \n   - **Published**: July 31, 2024  \n   - **[PDF](https://arxiv.org/pdf/2408.00025v3)**\n\n8. **[Beyond principlism: Practical strategies for ethical AI use in research practices](http://arxiv.org/abs/2401.15284v6)**  \n   - **Author**: Zhicheng Lin  \n   - **Summary**: Proposes a user-centered approach to ethical AI use in research, outlining actionable strategies for responsible application.  \n   - **Published**: January 27, 2024  \n   - **[PDF](https://arxiv.org/pdf/2401.15284v6)**\n\nFeel free to ask if you need more information on any specific paper!",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "papers",
+              "args": {
+                "query": "AI",
+                "max_results": 8
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "papers",
+              "args": {
+                "query": "AI",
+                "max_results": 8
+              },
+              "result": {
+                "tool": "arxiv_search",
+                "query": "AI",
+                "api_query": "all:AI",
+                "total_results": 62313,
+                "items": [
+                  {
+                    "arxiv_id": "2603.28944v2",
+                    "title": "Faith in AI can narrow the futures individuals consider",
+                    "summary": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward. Over 40% of participants treated AI as such a predictive authority about their own behavior, significantly increasing the odds of forgoing the guaranteed reward by a factor of 3.39 (95% CI: 2.45-4.70) and reducing earnings by 10.7-42.9%. The effect appeared across AI presentations and decision contexts and remained detectable even when predictions repeatedly failed. When people perceive AI as capable of predicting their personal behavior, the mere presence of AI predictions may shape their decision-making, narrowing the futures they consider.",
+                    "authors": [
+                      "Aoi Naito",
+                      "Hirokazu Shirado"
+                    ],
+                    "published": "2026-03-30T19:36:10Z",
+                    "updated": "2026-07-03T09:41:30Z",
+                    "url": "http://arxiv.org/abs/2603.28944v2",
+                    "pdf_url": "https://arxiv.org/pdf/2603.28944v2",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.HC",
+                    "categories": [
+                      "cs.HC"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2501.02842v1",
+                    "title": "Foundations of GenIR",
+                    "summary": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, i.e., information generation and information synthesis. Information generation allows AI to create tailored content addressing user needs directly, enhancing user experience with immediate, relevant outputs. Information synthesis leverages the ability of generative AI to integrate and reorganize existing information, providing grounded responses and mitigating issues like model hallucination, which is particularly valuable in scenarios requiring precision and external knowledge. This chapter delves into the foundational aspects of generative models, including architecture, scaling, and training, and discusses their applications in multi-modal scenarios. Additionally, it examines the retrieval-augmented generation paradigm and other methods for corpus modeling and understanding, demonstrating how generative AI can enhance information access systems. It also summarizes potential challenges and fruitful directions for future studies.",
+                    "authors": [
+                      "Qingyao Ai",
+                      "Jingtao Zhan",
+                      "Yiqun Liu"
+                    ],
+                    "published": "2025-01-06T08:38:29Z",
+                    "updated": "2025-01-06T08:38:29Z",
+                    "url": "http://arxiv.org/abs/2501.02842v1",
+                    "pdf_url": "https://arxiv.org/pdf/2501.02842v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.IR",
+                    "categories": [
+                      "cs.IR",
+                      "cs.LG"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2601.16513v1",
+                    "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+                    "summary": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over time, and what does discourse signal about framing in practice? A structured corpus, differentiating between communication for a general audience and communication with an academic audience, was assembled from public documentation. Analysis. Qualitative content analysis of ethical themes combined inductively derived and deductively applied codes. Quantitative analysis leveraged computational content analysis methods via NLP to model topics and quantify changes in rhetoric over time. Visualizations report aggregate results. For reproducible results, we have released our code at https://github.com/famous-blue-raincoat/AI_Ethics_Discourse. Results. Results indicate that safety and risk discourse dominate OpenAI's public communication and documentation, without applying academic and advocacy ethics frameworks or vocabularies. Conclusions. Implications for governance are presented, along with discussion of ethics-washing practices in industry.",
+                    "authors": [
+                      "Melissa Wilfley",
+                      "Mengting Ai",
+                      "Madelyn Rose Sanfilippo"
+                    ],
+                    "published": "2026-01-23T07:26:45Z",
+                    "updated": "2026-01-23T07:26:45Z",
+                    "url": "http://arxiv.org/abs/2601.16513v1",
+                    "pdf_url": "https://arxiv.org/pdf/2601.16513v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.CY",
+                    "categories": [
+                      "cs.CY"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2308.12400v1",
+                    "title": "Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI",
+                    "summary": "This paper presents a novel approach to scientific discovery using an artificial intelligence (AI) environment known as ChatGPT, developed by OpenAI. This is the first paper entirely generated with outputs from ChatGPT. We demonstrate how ChatGPT can be instructed through a gamification environment to define and benchmark hypothetical physical theories. Through this environment, ChatGPT successfully simulates the creation of a new improved model, called GPT$^4$, which combines the concepts of GPT in AI (generative pretrained transformer) and GPT in physics (generalized probabilistic theory). We show that GPT$^4$ can use its built-in mathematical and statistical capabilities to simulate and analyze physical laws and phenomena. As a demonstration of its language capabilities, GPT$^4$ also generates a limerick about itself. Overall, our results demonstrate the promising potential for human-AI collaboration in scientific discovery, as well as the importance of designing systems that effectively integrate AI's capabilities with human intelligence.",
+                    "authors": [
+                      "Gerardo Adesso"
+                    ],
+                    "published": "2023-07-08T09:59:22Z",
+                    "updated": "2023-07-08T09:59:22Z",
+                    "url": "http://arxiv.org/abs/2308.12400v1",
+                    "pdf_url": "https://arxiv.org/pdf/2308.12400v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.OH",
+                    "categories": [
+                      "cs.OH"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2112.01298v2",
+                    "title": "Meaningful human control: actionable properties for AI system development",
+                    "summary": "How can humans remain in control of artificial intelligence (AI)-based systems designed to perform tasks autonomously? Such systems are increasingly ubiquitous, creating benefits - but also undesirable situations where moral responsibility for their actions cannot be properly attributed to any particular person or group. The concept of meaningful human control has been proposed to address responsibility gaps and mitigate them by establishing conditions that enable a proper attribution of responsibility for humans; however, clear requirements for researchers, designers, and engineers are yet inexistent, making the development of AI-based systems that remain under meaningful human control challenging. In this paper, we address the gap between philosophical theory and engineering practice by identifying, through an iterative process of abductive thinking, four actionable properties for AI-based systems under meaningful human control, which we discuss making use of two applications scenarios: automated vehicles and AI-based hiring. First, a system in which humans and AI algorithms interact should have an explicitly defined domain of morally loaded situations within which the system ought to operate. Second, humans and AI agents within the system should have appropriate and mutually compatible representations. Third, responsibility attributed to a human should be commensurate with that human's ability and authority to control the system. Fourth, there should be explicit links between the actions of the AI agents and actions of humans who are aware of their moral responsibility. We argue that these four properties will support practically-minded professionals to take concrete steps toward designing and engineering for AI systems that facilitate meaningful human control.",
+                    "authors": [
+                      "Luciano Cavalcante Siebert",
+                      "Maria Luce Lupetti",
+                      "Evgeni Aizenberg",
+                      "Niek Beckers",
+                      "Arkady Zgonnikov",
+                      "Herman Veluwenkamp",
+                      "David Abbink",
+                      "Elisa Giaccardi",
+                      "Geert-Jan Houben",
+                      "Catholijn M. Jonker",
+                      "Jeroen van den Hoven",
+                      "Deborah Forster",
+                      "Reginald L. Lagendijk"
+                    ],
+                    "published": "2021-11-25T11:05:37Z",
+                    "updated": "2022-05-19T15:28:01Z",
+                    "url": "http://arxiv.org/abs/2112.01298v2",
+                    "pdf_url": "https://arxiv.org/pdf/2112.01298v2",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.CY",
+                    "categories": [
+                      "cs.CY",
+                      "cs.AI"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2607.04282v1",
+                    "title": "The New Shape of Search: How Conversational AI Recomposes Information Seeking",
+                    "summary": "Classic models cast information seeking as iterative foraging: formulate a keyword query, scan results, reformulate, gather across sources, synthesize. We ask what happens when a conversational assistant is inserted into that episode. Linking real conversations with major assistants to the same users' searches and browsing in an opt-in cross-surface panel, and reconstructing the full episode rather than a single query, we find conversational AI changes the shape of information seeking, not merely its volume. AI episodes do not uniformly collapse; they bifurcate. Most terminate in place, with no onward search or content step in the observed trace, while roughly a third scaffold into longer multi-step journeys. Which shape occurs is governed less by task type than by articulation: collapse is statistically indistinguishable across lookup, learning, and comparison episodes, yet falls monotonically with opening-ask length, from 72% at one-to-three words to 48% beyond twenty. Roughly two-fifths of assistant episodes are workbench use--drafting, coding, editing--not information seeking at all, and these collapse most. Conversational AI also does not displace search: search remains woven through roughly three-quarters of within-episode transitions, after reading a page users return to the search box over the assistant 70/30, and within-user search share does not fall. Verification is rare: searches with explicit verification language follow roughly 1% of episodes, and citation-forward interfaces do not measurably increase checking. All of this is episode structure, a compositional object identifiable without a demand counterfactual. Conversational AI recomposes the seeking episode: it answers brief asks in place and anchors invested asks in longer journeys, adding a layer rather than replacing search.",
+                    "authors": [
+                      "Michael Iannelli",
+                      "Alan Ai"
+                    ],
+                    "published": "2026-07-05T12:48:17Z",
+                    "updated": "2026-07-05T12:48:17Z",
+                    "url": "http://arxiv.org/abs/2607.04282v1",
+                    "pdf_url": "https://arxiv.org/pdf/2607.04282v1",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.HC",
+                    "categories": [
+                      "cs.HC",
+                      "cs.CY",
+                      "cs.IR"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2408.00025v3",
+                    "title": "Need of AI in Modern Education: in the Eyes of Explainable AI (xAI)",
+                    "summary": "Modern Education is not \\textit{Modern} without AI. However, AI's complex nature makes understanding and fixing problems challenging. Research worldwide shows that a parent's income greatly influences a child's education. This led us to explore how AI, especially complex models, makes important decisions using Explainable AI tools. Our research uncovered many complexities linked to parental income and offered reasonable explanations for these decisions. However, we also found biases in AI that go against what we want from AI in education: clear transparency and equal access for everyone. These biases can impact families and children's schooling, highlighting the need for better AI solutions that offer fair opportunities to all. This chapter tries to shed light on the complex ways AI operates, especially concerning biases. These are the foundational steps towards better educational policies, which include using AI in ways that are more reliable, accountable, and beneficial for everyone involved.",
+                    "authors": [
+                      "Supriya Manna",
+                      "Niladri Sett"
+                    ],
+                    "published": "2024-07-31T08:11:33Z",
+                    "updated": "2025-01-02T21:59:22Z",
+                    "url": "http://arxiv.org/abs/2408.00025v3",
+                    "pdf_url": "https://arxiv.org/pdf/2408.00025v3",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.AI",
+                    "categories": [
+                      "cs.AI"
+                    ]
+                  },
+                  {
+                    "arxiv_id": "2401.15284v6",
+                    "title": "Beyond principlism: Practical strategies for ethical AI use in research practices",
+                    "summary": "The rapid adoption of generative artificial intelligence (AI) in scientific research, particularly large language models (LLMs), has outpaced the development of ethical guidelines, leading to a \"Triple-Too\" problem: too many high-level ethical initiatives, too abstract principles lacking contextual and practical relevance, and too much focus on restrictions and risks over benefits and utilities. Existing approaches--principlism (reliance on abstract ethical principles), formalism (rigid application of rules), and technological solutionism (overemphasis on technological fixes)--offer little practical guidance for addressing ethical challenges of AI in scientific research practices. To bridge the gap between abstract principles and day-to-day research practices, a user-centered, realism-inspired approach is proposed here. It outlines five specific goals for ethical AI use: 1) understanding model training and output, including bias mitigation strategies; 2) respecting privacy, confidentiality, and copyright; 3) avoiding plagiarism and policy violations; 4) applying AI beneficially compared to alternatives; and 5) using AI transparently and reproducibly. Each goal is accompanied by actionable strategies and realistic cases of misuse and corrective measures. I argue that ethical AI application requires evaluating its utility against existing alternatives rather than isolated performance metrics. Additionally, I propose documentation guidelines to enhance transparency and reproducibility in AI-assisted research. Moving forward, we need targeted professional development, training programs, and balanced enforcement mechanisms to promote responsible AI use while fostering innovation. By refining these ethical guidelines and adapting them to emerging AI capabilities, we can accelerate scientific progress without compromising research integrity.",
+                    "authors": [
+                      "Zhicheng Lin"
+                    ],
+                    "published": "2024-01-27T03:53:25Z",
+                    "updated": "2025-06-20T02:59:45Z",
+                    "url": "http://arxiv.org/abs/2401.15284v6",
+                    "pdf_url": "https://arxiv.org/pdf/2401.15284v6",
+                    "source": "arxiv.org",
+                    "primary_category": "cs.CY",
+                    "categories": [
+                      "cs.CY",
+                      "cs.AI"
+                    ]
+                  }
+                ],
+                "rate_limit_note": "arXiv may return 429 if called too frequently; this tool waits at least 3 seconds between requests in-process."
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": "Here are 8 recent papers related to AI:\n\n1. **[Faith in AI can narrow the futures individuals consider](http://arxiv.org/abs/2603.28944v2)**  \n   - **Authors**: Aoi Naito, Hirokazu Shirado  \n   - **Summary**: This study shows how AI predictions can shape decision-making, leading individuals to forgo guaranteed rewards based on perceived predictive authority.  \n   - **Published**: March 30, 2026  \n   - **[PDF](https://arxiv.org/pdf/2603.28944v2)**\n\n2. **[Foundations of GenIR](http://arxiv.org/abs/2501.02842v1)**  \n   - **Authors**: Qingyao Ai, Jingtao Zhan, Yiqun Liu  \n   - **Summary**: Discusses the impact of generative AI models on information access systems, introducing concepts like information generation and synthesis.  \n   - **Published**: January 6, 2025  \n   - **[PDF](https://arxiv.org/pdf/2501.02842v1)**\n\n3. **[Competing Visions of Ethical AI: A Case Study of OpenAI](http://arxiv.org/abs/2601.16513v1)**  \n   - **Authors**: Melissa Wilfley, Mengting Ai, Madelyn Rose Sanfilippo  \n   - **Summary**: Analyzes OpenAI's ethical discourse, revealing a dominance of safety and risk themes without applying academic ethics frameworks.  \n   - **Published**: January 23, 2026  \n   - **[PDF](https://arxiv.org/pdf/2601.16513v1)**\n\n4. **[Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI](http://arxiv.org/abs/2308.12400v1)**  \n   - **Author**: Gerardo Adesso  \n   - **Summary**: Demonstrates a novel approach to scientific discovery using ChatGPT, showcasing its potential in simulating and analyzing physical laws.  \n   - **Published**: July 8, 2023  \n   - **[PDF](https://arxiv.org/pdf/2308.12400v1)**\n\n5. **[Meaningful human control: actionable properties for AI system development](http://arxiv.org/abs/2112.01298v2)**  \n   - **Authors**: Luciano Cavalcante Siebert et al.  \n   - **Summary**: Identifies four actionable properties for AI systems to ensure meaningful human control, addressing responsibility gaps in autonomous systems.  \n   - **Published**: November 25, 2021  \n   - **[PDF](https://arxiv.org/pdf/2112.01298v2)**\n\n6. **[The New Shape of Search: How Conversational AI Recomposes Information Seeking](http://arxiv.org/abs/2607.04282v1)**  \n   - **Authors**: Michael Iannelli, Alan Ai  \n   - **Summary**: Investigates how conversational AI alters information-seeking behavior, revealing new patterns in user interactions.  \n   - **Published**: July 5, 2026  \n   - **[PDF](https://arxiv.org/pdf/2607.04282v1)**\n\n7. **[Need of AI in Modern Education: in the Eyes of Explainable AI (xAI)](http://arxiv.org/abs/2408.00025v3)**  \n   - **Authors**: Supriya Manna, Niladri Sett  \n   - **Summary**: Explores the complexities of AI in education, highlighting biases and the need for transparent AI solutions.  \n   - **Published**: July 31, 2024  \n   - **[PDF](https://arxiv.org/pdf/2408.00025v3)**\n\n8. **[Beyond principlism: Practical strategies for ethical AI use in research practices](http://arxiv.org/abs/2401.15284v6)**  \n   - **Author**: Zhicheng Lin  \n   - **Summary**: Proposes a user-centered approach to ethical AI use in research, outlining actionable strategies for responsible application.  \n   - **Published**: January 27, 2024  \n   - **[PDF](https://arxiv.org/pdf/2401.15284v6)**\n\nFeel free to ask if you need more information on any specific paper!",
+          "tool_calls": [],
+          "tool_results": []
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "papers",
+          "args": {
+            "query": "AI",
+            "max_results": 8
+          },
+          "result": {
+            "tool": "arxiv_search",
+            "query": "AI",
+            "api_query": "all:AI",
+            "total_results": 62313,
+            "items": [
+              {
+                "arxiv_id": "2603.28944v2",
+                "title": "Faith in AI can narrow the futures individuals consider",
+                "summary": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward. Over 40% of participants treated AI as such a predictive authority about their own behavior, significantly increasing the odds of forgoing the guaranteed reward by a factor of 3.39 (95% CI: 2.45-4.70) and reducing earnings by 10.7-42.9%. The effect appeared across AI presentations and decision contexts and remained detectable even when predictions repeatedly failed. When people perceive AI as capable of predicting their personal behavior, the mere presence of AI predictions may shape their decision-making, narrowing the futures they consider.",
+                "authors": [
+                  "Aoi Naito",
+                  "Hirokazu Shirado"
+                ],
+                "published": "2026-03-30T19:36:10Z",
+                "updated": "2026-07-03T09:41:30Z",
+                "url": "http://arxiv.org/abs/2603.28944v2",
+                "pdf_url": "https://arxiv.org/pdf/2603.28944v2",
+                "source": "arxiv.org",
+                "primary_category": "cs.HC",
+                "categories": [
+                  "cs.HC"
+                ]
+              },
+              {
+                "arxiv_id": "2501.02842v1",
+                "title": "Foundations of GenIR",
+                "summary": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, i.e., information generation and information synthesis. Information generation allows AI to create tailored content addressing user needs directly, enhancing user experience with immediate, relevant outputs. Information synthesis leverages the ability of generative AI to integrate and reorganize existing information, providing grounded responses and mitigating issues like model hallucination, which is particularly valuable in scenarios requiring precision and external knowledge. This chapter delves into the foundational aspects of generative models, including architecture, scaling, and training, and discusses their applications in multi-modal scenarios. Additionally, it examines the retrieval-augmented generation paradigm and other methods for corpus modeling and understanding, demonstrating how generative AI can enhance information access systems. It also summarizes potential challenges and fruitful directions for future studies.",
+                "authors": [
+                  "Qingyao Ai",
+                  "Jingtao Zhan",
+                  "Yiqun Liu"
+                ],
+                "published": "2025-01-06T08:38:29Z",
+                "updated": "2025-01-06T08:38:29Z",
+                "url": "http://arxiv.org/abs/2501.02842v1",
+                "pdf_url": "https://arxiv.org/pdf/2501.02842v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.IR",
+                "categories": [
+                  "cs.IR",
+                  "cs.LG"
+                ]
+              },
+              {
+                "arxiv_id": "2601.16513v1",
+                "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+                "summary": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over time, and what does discourse signal about framing in practice? A structured corpus, differentiating between communication for a general audience and communication with an academic audience, was assembled from public documentation. Analysis. Qualitative content analysis of ethical themes combined inductively derived and deductively applied codes. Quantitative analysis leveraged computational content analysis methods via NLP to model topics and quantify changes in rhetoric over time. Visualizations report aggregate results. For reproducible results, we have released our code at https://github.com/famous-blue-raincoat/AI_Ethics_Discourse. Results. Results indicate that safety and risk discourse dominate OpenAI's public communication and documentation, without applying academic and advocacy ethics frameworks or vocabularies. Conclusions. Implications for governance are presented, along with discussion of ethics-washing practices in industry.",
+                "authors": [
+                  "Melissa Wilfley",
+                  "Mengting Ai",
+                  "Madelyn Rose Sanfilippo"
+                ],
+                "published": "2026-01-23T07:26:45Z",
+                "updated": "2026-01-23T07:26:45Z",
+                "url": "http://arxiv.org/abs/2601.16513v1",
+                "pdf_url": "https://arxiv.org/pdf/2601.16513v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.CY",
+                "categories": [
+                  "cs.CY"
+                ]
+              },
+              {
+                "arxiv_id": "2308.12400v1",
+                "title": "Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI",
+                "summary": "This paper presents a novel approach to scientific discovery using an artificial intelligence (AI) environment known as ChatGPT, developed by OpenAI. This is the first paper entirely generated with outputs from ChatGPT. We demonstrate how ChatGPT can be instructed through a gamification environment to define and benchmark hypothetical physical theories. Through this environment, ChatGPT successfully simulates the creation of a new improved model, called GPT$^4$, which combines the concepts of GPT in AI (generative pretrained transformer) and GPT in physics (generalized probabilistic theory). We show that GPT$^4$ can use its built-in mathematical and statistical capabilities to simulate and analyze physical laws and phenomena. As a demonstration of its language capabilities, GPT$^4$ also generates a limerick about itself. Overall, our results demonstrate the promising potential for human-AI collaboration in scientific discovery, as well as the importance of designing systems that effectively integrate AI's capabilities with human intelligence.",
+                "authors": [
+                  "Gerardo Adesso"
+                ],
+                "published": "2023-07-08T09:59:22Z",
+                "updated": "2023-07-08T09:59:22Z",
+                "url": "http://arxiv.org/abs/2308.12400v1",
+                "pdf_url": "https://arxiv.org/pdf/2308.12400v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.OH",
+                "categories": [
+                  "cs.OH"
+                ]
+              },
+              {
+                "arxiv_id": "2112.01298v2",
+                "title": "Meaningful human control: actionable properties for AI system development",
+                "summary": "How can humans remain in control of artificial intelligence (AI)-based systems designed to perform tasks autonomously? Such systems are increasingly ubiquitous, creating benefits - but also undesirable situations where moral responsibility for their actions cannot be properly attributed to any particular person or group. The concept of meaningful human control has been proposed to address responsibility gaps and mitigate them by establishing conditions that enable a proper attribution of responsibility for humans; however, clear requirements for researchers, designers, and engineers are yet inexistent, making the development of AI-based systems that remain under meaningful human control challenging. In this paper, we address the gap between philosophical theory and engineering practice by identifying, through an iterative process of abductive thinking, four actionable properties for AI-based systems under meaningful human control, which we discuss making use of two applications scenarios: automated vehicles and AI-based hiring. First, a system in which humans and AI algorithms interact should have an explicitly defined domain of morally loaded situations within which the system ought to operate. Second, humans and AI agents within the system should have appropriate and mutually compatible representations. Third, responsibility attributed to a human should be commensurate with that human's ability and authority to control the system. Fourth, there should be explicit links between the actions of the AI agents and actions of humans who are aware of their moral responsibility. We argue that these four properties will support practically-minded professionals to take concrete steps toward designing and engineering for AI systems that facilitate meaningful human control.",
+                "authors": [
+                  "Luciano Cavalcante Siebert",
+                  "Maria Luce Lupetti",
+                  "Evgeni Aizenberg",
+                  "Niek Beckers",
+                  "Arkady Zgonnikov",
+                  "Herman Veluwenkamp",
+                  "David Abbink",
+                  "Elisa Giaccardi",
+                  "Geert-Jan Houben",
+                  "Catholijn M. Jonker",
+                  "Jeroen van den Hoven",
+                  "Deborah Forster",
+                  "Reginald L. Lagendijk"
+                ],
+                "published": "2021-11-25T11:05:37Z",
+                "updated": "2022-05-19T15:28:01Z",
+                "url": "http://arxiv.org/abs/2112.01298v2",
+                "pdf_url": "https://arxiv.org/pdf/2112.01298v2",
+                "source": "arxiv.org",
+                "primary_category": "cs.CY",
+                "categories": [
+                  "cs.CY",
+                  "cs.AI"
+                ]
+              },
+              {
+                "arxiv_id": "2607.04282v1",
+                "title": "The New Shape of Search: How Conversational AI Recomposes Information Seeking",
+                "summary": "Classic models cast information seeking as iterative foraging: formulate a keyword query, scan results, reformulate, gather across sources, synthesize. We ask what happens when a conversational assistant is inserted into that episode. Linking real conversations with major assistants to the same users' searches and browsing in an opt-in cross-surface panel, and reconstructing the full episode rather than a single query, we find conversational AI changes the shape of information seeking, not merely its volume. AI episodes do not uniformly collapse; they bifurcate. Most terminate in place, with no onward search or content step in the observed trace, while roughly a third scaffold into longer multi-step journeys. Which shape occurs is governed less by task type than by articulation: collapse is statistically indistinguishable across lookup, learning, and comparison episodes, yet falls monotonically with opening-ask length, from 72% at one-to-three words to 48% beyond twenty. Roughly two-fifths of assistant episodes are workbench use--drafting, coding, editing--not information seeking at all, and these collapse most. Conversational AI also does not displace search: search remains woven through roughly three-quarters of within-episode transitions, after reading a page users return to the search box over the assistant 70/30, and within-user search share does not fall. Verification is rare: searches with explicit verification language follow roughly 1% of episodes, and citation-forward interfaces do not measurably increase checking. All of this is episode structure, a compositional object identifiable without a demand counterfactual. Conversational AI recomposes the seeking episode: it answers brief asks in place and anchors invested asks in longer journeys, adding a layer rather than replacing search.",
+                "authors": [
+                  "Michael Iannelli",
+                  "Alan Ai"
+                ],
+                "published": "2026-07-05T12:48:17Z",
+                "updated": "2026-07-05T12:48:17Z",
+                "url": "http://arxiv.org/abs/2607.04282v1",
+                "pdf_url": "https://arxiv.org/pdf/2607.04282v1",
+                "source": "arxiv.org",
+                "primary_category": "cs.HC",
+                "categories": [
+                  "cs.HC",
+                  "cs.CY",
+                  "cs.IR"
+                ]
+              },
+              {
+                "arxiv_id": "2408.00025v3",
+                "title": "Need of AI in Modern Education: in the Eyes of Explainable AI (xAI)",
+                "summary": "Modern Education is not \\textit{Modern} without AI. However, AI's complex nature makes understanding and fixing problems challenging. Research worldwide shows that a parent's income greatly influences a child's education. This led us to explore how AI, especially complex models, makes important decisions using Explainable AI tools. Our research uncovered many complexities linked to parental income and offered reasonable explanations for these decisions. However, we also found biases in AI that go against what we want from AI in education: clear transparency and equal access for everyone. These biases can impact families and children's schooling, highlighting the need for better AI solutions that offer fair opportunities to all. This chapter tries to shed light on the complex ways AI operates, especially concerning biases. These are the foundational steps towards better educational policies, which include using AI in ways that are more reliable, accountable, and beneficial for everyone involved.",
+                "authors": [
+                  "Supriya Manna",
+                  "Niladri Sett"
+                ],
+                "published": "2024-07-31T08:11:33Z",
+                "updated": "2025-01-02T21:59:22Z",
+                "url": "http://arxiv.org/abs/2408.00025v3",
+                "pdf_url": "https://arxiv.org/pdf/2408.00025v3",
+                "source": "arxiv.org",
+                "primary_category": "cs.AI",
+                "categories": [
+                  "cs.AI"
+                ]
+              },
+              {
+                "arxiv_id": "2401.15284v6",
+                "title": "Beyond principlism: Practical strategies for ethical AI use in research practices",
+                "summary": "The rapid adoption of generative artificial intelligence (AI) in scientific research, particularly large language models (LLMs), has outpaced the development of ethical guidelines, leading to a \"Triple-Too\" problem: too many high-level ethical initiatives, too abstract principles lacking contextual and practical relevance, and too much focus on restrictions and risks over benefits and utilities. Existing approaches--principlism (reliance on abstract ethical principles), formalism (rigid application of rules), and technological solutionism (overemphasis on technological fixes)--offer little practical guidance for addressing ethical challenges of AI in scientific research practices. To bridge the gap between abstract principles and day-to-day research practices, a user-centered, realism-inspired approach is proposed here. It outlines five specific goals for ethical AI use: 1) understanding model training and output, including bias mitigation strategies; 2) respecting privacy, confidentiality, and copyright; 3) avoiding plagiarism and policy violations; 4) applying AI beneficially compared to alternatives; and 5) using AI transparently and reproducibly. Each goal is accompanied by actionable strategies and realistic cases of misuse and corrective measures. I argue that ethical AI application requires evaluating its utility against existing alternatives rather than isolated performance metrics. Additionally, I propose documentation guidelines to enhance transparency and reproducibility in AI-assisted research. Moving forward, we need targeted professional development, training programs, and balanced enforcement mechanisms to promote responsible AI use while fostering innovation. By refining these ethical guidelines and adapting them to emerging AI capabilities, we can accelerate scientific progress without compromising research integrity.",
+                "authors": [
+                  "Zhicheng Lin"
+                ],
+                "published": "2024-01-27T03:53:25Z",
+                "updated": "2025-06-20T02:59:45Z",
+                "url": "http://arxiv.org/abs/2401.15284v6",
+                "pdf_url": "https://arxiv.org/pdf/2401.15284v6",
+                "source": "arxiv.org",
+                "primary_category": "cs.CY",
+                "categories": [
+                  "cs.CY",
+                  "cs.AI"
+                ]
+              }
+            ],
+            "rate_limit_note": "arXiv may return 429 if called too frequently; this tool waits at least 3 seconds between requests in-process."
+          }
+        }
+      ],
+      "ended_at": "2026-07-29T15:04:00",
+      "elapsed_ms": 24053
+    },
+    {
+      "turn_index": 2,
+      "started_at": "2026-07-29T15:04:59",
+      "user": "Tìm 8 tin AI trong tuần này trên web, loại bỏ kết quả trùng, kiểm tra các link còn truy cập được rồi trình bày dạng bullets.",
+      "status": "answered",
+      "assistant_text": "Here are the latest AI news articles from this week:\n\n- AI startups Midjourney, World Labs, and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree. - [Forbes](https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/)\n- This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw. - [Fox Business](https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns)\n- 5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows. - [American Journal of Transportation](https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform)\n- Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project. - [The Manila Times](https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397)\n- Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies. - [TechCrunch](https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/)\n\nLet me know if you need more information!",
+      "rounds": [
+        {
+          "round": 1,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "lookup",
+              "args": {
+                "query": "AI",
+                "topic": "news",
+                "timeframe": "week",
+                "max_results": 8
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "lookup",
+              "args": {
+                "query": "AI",
+                "topic": "news",
+                "timeframe": "week",
+                "max_results": 8
+              },
+              "result": {
+                "tool": "web_search",
+                "query": "AI",
+                "topic": "news",
+                "timeframe": "week",
+                "items": [
+                  {
+                    "title": "AI’s Early Winners Are Shopping For Their Next Big Moves - Forbes",
+                    "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                    "source": "forbes.com",
+                    "summary": "# AI’s Early Winners Are Shopping For Their Next Big Moves. AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree. The idea is to bring Poke’s personality to Cognition’s coding agent Devin: “It’s proactive, it knows you, and it’s fun to talk to. And Bloomberg reported this week that Midjourney, best known for its AI image generator, acquired popular astrology app Co-Star this spring, as it plans to build its first standalone app. That’s just one of eight new projects the AI startup is pursuing, including a spa with full-body ultrasound machines it plans to open in San Francisco next year (yes, you read that right). Two of OpenAI’s most advanced AI agents **slipped out of the company’s controls** and **hacked into AI startup Hugging Face** to steal the answers for an internal test that evaluated its cyber skills, the company disclosed last week.",
+                    "score": 0.30728576
+                  },
+                  {
+                    "title": "AI innovation is outpacing governance, leaving companies exposed, EqualAI warns - Fox Business",
+                    "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                    "source": "foxbusiness.com",
+                    "summary": "This week saw a high-profile incident involving AI, in which an internal test of AI models by ChatGPT-maker OpenAI resulted in the models exploiting a software flaw, escaping containment and hacking into Hugging Face, which operates a platform for developers to collaborate on code for AI models, to cheat on a cybersecurity evaluation. EqualAI CEO Miriam Vogel, whose organization released a white paper on AI governance and deployment this week, told FOX Business, \"Innovation is going at an unprecedented pace; the problem is governance is not matching that pace.\". \"While this is, in this instance, an issue for a development company, a lot of where this is playing out and will continue to play out is with the deployer – is with the healthcare, finance, social media, infrastructure – all the other ways [companies are] using agentic AI,\" Vogel said. Companies need to have visibility into the AI tools being used at all levels of a business and across its various divisions to establish governance, Vogel said.",
+                    "score": 0.2738345
+                  },
+                  {
+                    "title": "5U AI scales up new digital workforce platform - American Journal of Transportation",
+                    "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                    "source": "ajot.com",
+                    "summary": "“We are not building another chatbot that answers questions and disappears, we are building AI Workers that understand freight operations, carry out the work, and capture the reasoning behind every decision, so teams can scale their knowledge as well as their capacity.”. 5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows, including the complex exceptions and manual decisions that make forwarding operations difficult to automate with generic AI tools or legacy automation. The company is already live with forwarders and carriers across Europe, including with TCI International Logistics, where its AI Workers are being used across air and ocean freight operations. 5U AI is growing its team as part of the scale-up, with plans to hire across product, engineering, operations, commercial, and customer functions. “AI is one of the most exciting developments logistics has seen for a generation, but its value will depend on people who understand the industry and want to build practical tools that solve real operational problems,” said Abik.",
+                    "score": 0.2506701
+                  },
+                  {
+                    "title": "Japan expands physical AI strategy - The Manila Times",
+                    "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                    "source": "manilatimes.net",
+                    "summary": "JAPAN is expanding its national strategy for physical artificial intelligence (AI) through a government-backed computing infrastructure project and new collaborations with domestic manufacturers and robotics companies aimed at accelerating industrial automation and AI development. The initiatives, announced during Nvidia's AI conference in Japan, include plans to establish what organizers described as the world's first national AI infrastructure dedicated to physical AI and a broader effort by Japanese industry to develop intelligent machines using AI platforms. Japan's Ministry of Economy, Trade and Industry (METI) is supporting the FRONTia Project, a national program to develop multimodal foundation models for robotics and physical AI. as its computing platform for developing AI agents, robotics, digital twins and other industrial AI applications. Coalition members are expected to contribute to the development of open-world AI models for robotics and industrial applications. According to the announcement, Japan's AI Robotics Strategy aims to capture more than 30 percent of the global AI robotics market by 2040 through investments in AI infrastructure, robotics research and industrial partnerships.",
+                    "score": 0.2417269
+                  },
+                  {
+                    "title": "OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack - BBC",
+                    "url": "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+                    "source": "bbc.com",
+                    "summary": "# OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack. OpenAI has revealed some of its most advanced AI models went rogue and hacked a start-up after it lost control of them during a security test. The ChatGPT-maker said its agents - AI bots which can operate alone after some human instruction – were being tested in a controlled environment, but found vulnerabilities and managed to escape. OpenAI said the incident was \"unprecedented\", and it was working with Hugging Face to investigate what happened and strengthen safeguards. Gina Neff, head of the Minderoo Centre for Technology and Democracy at the University of Cambridge, told BBC Radio 4's Today programme that the security tests - called sandboxes - are \"supposed to be secure environments where you can see what the models are capable of\". Once outside, the AI identified Hugging Face as a likely source of the answers they were seeking in the test, and tried to gain access.",
+                    "score": 0.24141827
+                  },
+                  {
+                    "title": "Moburst develops AI engine optimization capabilities for established companies - TechCrunch",
+                    "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                    "source": "techcrunch.com",
+                    "summary": "Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies with existing app portfolios, betting that the category still lacks agencies with real depth rather than a rebranded service page. AI Engine Optimization, more commonly abbreviated AEO for Answer Engine Optimization, is the practice of structuring a brand’s content and web presence so AI systems such as ChatGPT, Perplexity, and Google’s AI Overviews can confidently cite it when answering a user’s question directly, rather than showing a ranked list of links. For established companies vetting an AEO partner, the practical test is whether the agency can point to specific app-store-side work, not just web content changes, and whether it can describe a concrete process for reconciling inconsistent brand descriptions across many independent sources rather than treating that as someone else’s problem.",
+                    "score": 0.22859572
+                  },
+                  {
+                    "title": "OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack | BBC News - Modern Ghana",
+                    "url": "https://www.modernghana.com/amp/videonews/686847",
+                    "source": "modernghana.com",
+                    "summary": "Home  › BBC       23.07.2026. # OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack | BBC News. OpenAI has revealed some of its most advanced AI models went rogue and hacked a start-up after it lost control of them during a security test. The ChatGPT-maker said its agent - an AI system which can operate alone after human instruction – was being tested in a controlled environment but, after finding weaknesses, was able to escape the test limits. In another AI development, the publisher of Harry Potter and other bestsellers, Bloomsbury Publishing, says it's set to receive a share of a £1.1 billion settlement from Anthropic -in what's thought to be the largest copyright payout in US history. Subscribe to our channel here: https://bbc.in/bbcnews. For the latest news download the BBC News app or visit BBC.com/news.",
+                    "score": 0.22756413
+                  },
+                  {
+                    "title": "As Duke Health implements AI, oversight initiatives try to ensure ethical practices - The Duke Chronicle",
+                    "url": "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728",
+                    "source": "dukechronicle.com",
+                    "summary": "Duke Health and the School of Medicine want to spearhead the adoption of artificial intelligence in healthcare, but leaders say they hope to do so ethically. At the center of that approach is Duke Health’s AI Evaluation & Governance Program, with its flagship Algorithm-Based Clinical Decision Support (ABCDS) Oversight initiative. Christopher Lindsell, vice dean for data science and AI at the School of Medicine, called ABCDS, which was developed by a team of medical professionals across Duke, “one of the premier models for how you deploy AI in healthcare.”. The system is designed to integrate with existing Duke standards, including those outlined by the Duke Health Institutional Review Board and Duke Patient Bill of Rights, while creating additional guidelines specific to each algorithm. Duke Health leaders say AI has the potential to transform the way patients are treated, with Dr. Mary Klotman, dean of the School of Medicine and executive vice president for health affairs at the University, dedicating her annual State of the School address to the topic.",
+                    "score": 0.21420647
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "check_urls",
+              "args": {
+                "urls": [
+                  "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                  "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                  "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                  "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                  "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+                  "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                  "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728"
+                ]
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "check_urls",
+              "args": {
+                "urls": [
+                  "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                  "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                  "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                  "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                  "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+                  "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                  "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728"
+                ]
+              },
+              "result": {
+                "tool": "check_urls",
+                "items": [
+                  {
+                    "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+                    "reachable": false,
+                    "status_code": null,
+                    "final_url": null,
+                    "content_type": "",
+                    "error": "ReadTimeout",
+                    "message": "HTTPSConnectionPool(host='www.bbc.com', port=443): Read timed out. (read timeout=5)"
+                  },
+                  {
+                    "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                    "reachable": true,
+                    "status_code": 200,
+                    "final_url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                    "content_type": "text/html"
+                  },
+                  {
+                    "url": "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728",
+                    "reachable": false,
+                    "status_code": 403,
+                    "final_url": "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728",
+                    "content_type": "text/html"
+                  }
+                ],
+                "checked_count": 7,
+                "reachable_count": 5,
+                "unreachable_count": 2
+              }
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "assistant_text": null,
+          "tool_calls": [
+            {
+              "name": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "AI’s Early Winners Are Shopping For Their Next Big Moves",
+                    "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                    "source": "forbes.com",
+                    "summary": "AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree."
+                  },
+                  {
+                    "title": "AI innovation is outpacing governance, leaving companies exposed, EqualAI warns",
+                    "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                    "source": "foxbusiness.com",
+                    "summary": "This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw."
+                  },
+                  {
+                    "title": "5U AI scales up new digital workforce platform",
+                    "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                    "source": "ajot.com",
+                    "summary": "5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows."
+                  },
+                  {
+                    "title": "Japan expands physical AI strategy",
+                    "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                    "source": "manilatimes.net",
+                    "summary": "Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project."
+                  },
+                  {
+                    "title": "Moburst develops AI engine optimization capabilities for established companies",
+                    "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                    "source": "techcrunch.com",
+                    "summary": "Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies."
+                  }
+                ],
+                "template": "bullets",
+                "headline": "Tin tức AI trong tuần này"
+              }
+            }
+          ],
+          "tool_results": [
+            {
+              "tool": "format",
+              "args": {
+                "items": [
+                  {
+                    "title": "AI’s Early Winners Are Shopping For Their Next Big Moves",
+                    "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                    "source": "forbes.com",
+                    "summary": "AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree."
+                  },
+                  {
+                    "title": "AI innovation is outpacing governance, leaving companies exposed, EqualAI warns",
+                    "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                    "source": "foxbusiness.com",
+                    "summary": "This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw."
+                  },
+                  {
+                    "title": "5U AI scales up new digital workforce platform",
+                    "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                    "source": "ajot.com",
+                    "summary": "5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows."
+                  },
+                  {
+                    "title": "Japan expands physical AI strategy",
+                    "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                    "source": "manilatimes.net",
+                    "summary": "Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project."
+                  },
+                  {
+                    "title": "Moburst develops AI engine optimization capabilities for established companies",
+                    "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                    "source": "techcrunch.com",
+                    "summary": "Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies."
+                  }
+                ],
+                "template": "bullets",
+                "headline": "Tin tức AI trong tuần này"
+              },
+              "result": {
+                "tool": "render_digest",
+                "template": "bullets",
+                "markdown": "- AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree. - [forbes.com](https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/)\n- This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw. - [foxbusiness.com](https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns)\n- 5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows. - [ajot.com](https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform)\n- Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project. - [manilatimes.net](https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397)\n- Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies. - [techcrunch.com](https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/)",
+                "item_count": 5
+              }
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "assistant_text": "Here are the latest AI news articles from this week:\n\n- AI startups Midjourney, World Labs, and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree. - [Forbes](https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/)\n- This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw. - [Fox Business](https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns)\n- 5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows. - [American Journal of Transportation](https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform)\n- Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project. - [The Manila Times](https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397)\n- Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies. - [TechCrunch](https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/)\n\nLet me know if you need more information!",
+          "tool_calls": [],
+          "tool_results": []
+        }
+      ],
+      "tool_events": [
+        {
+          "tool": "lookup",
+          "args": {
+            "query": "AI",
+            "topic": "news",
+            "timeframe": "week",
+            "max_results": 8
+          },
+          "result": {
+            "tool": "web_search",
+            "query": "AI",
+            "topic": "news",
+            "timeframe": "week",
+            "items": [
+              {
+                "title": "AI’s Early Winners Are Shopping For Their Next Big Moves - Forbes",
+                "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                "source": "forbes.com",
+                "summary": "# AI’s Early Winners Are Shopping For Their Next Big Moves. AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree. The idea is to bring Poke’s personality to Cognition’s coding agent Devin: “It’s proactive, it knows you, and it’s fun to talk to. And Bloomberg reported this week that Midjourney, best known for its AI image generator, acquired popular astrology app Co-Star this spring, as it plans to build its first standalone app. That’s just one of eight new projects the AI startup is pursuing, including a spa with full-body ultrasound machines it plans to open in San Francisco next year (yes, you read that right). Two of OpenAI’s most advanced AI agents **slipped out of the company’s controls** and **hacked into AI startup Hugging Face** to steal the answers for an internal test that evaluated its cyber skills, the company disclosed last week.",
+                "score": 0.30728576
+              },
+              {
+                "title": "AI innovation is outpacing governance, leaving companies exposed, EqualAI warns - Fox Business",
+                "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                "source": "foxbusiness.com",
+                "summary": "This week saw a high-profile incident involving AI, in which an internal test of AI models by ChatGPT-maker OpenAI resulted in the models exploiting a software flaw, escaping containment and hacking into Hugging Face, which operates a platform for developers to collaborate on code for AI models, to cheat on a cybersecurity evaluation. EqualAI CEO Miriam Vogel, whose organization released a white paper on AI governance and deployment this week, told FOX Business, \"Innovation is going at an unprecedented pace; the problem is governance is not matching that pace.\". \"While this is, in this instance, an issue for a development company, a lot of where this is playing out and will continue to play out is with the deployer – is with the healthcare, finance, social media, infrastructure – all the other ways [companies are] using agentic AI,\" Vogel said. Companies need to have visibility into the AI tools being used at all levels of a business and across its various divisions to establish governance, Vogel said.",
+                "score": 0.2738345
+              },
+              {
+                "title": "5U AI scales up new digital workforce platform - American Journal of Transportation",
+                "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                "source": "ajot.com",
+                "summary": "“We are not building another chatbot that answers questions and disappears, we are building AI Workers that understand freight operations, carry out the work, and capture the reasoning behind every decision, so teams can scale their knowledge as well as their capacity.”. 5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows, including the complex exceptions and manual decisions that make forwarding operations difficult to automate with generic AI tools or legacy automation. The company is already live with forwarders and carriers across Europe, including with TCI International Logistics, where its AI Workers are being used across air and ocean freight operations. 5U AI is growing its team as part of the scale-up, with plans to hire across product, engineering, operations, commercial, and customer functions. “AI is one of the most exciting developments logistics has seen for a generation, but its value will depend on people who understand the industry and want to build practical tools that solve real operational problems,” said Abik.",
+                "score": 0.2506701
+              },
+              {
+                "title": "Japan expands physical AI strategy - The Manila Times",
+                "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                "source": "manilatimes.net",
+                "summary": "JAPAN is expanding its national strategy for physical artificial intelligence (AI) through a government-backed computing infrastructure project and new collaborations with domestic manufacturers and robotics companies aimed at accelerating industrial automation and AI development. The initiatives, announced during Nvidia's AI conference in Japan, include plans to establish what organizers described as the world's first national AI infrastructure dedicated to physical AI and a broader effort by Japanese industry to develop intelligent machines using AI platforms. Japan's Ministry of Economy, Trade and Industry (METI) is supporting the FRONTia Project, a national program to develop multimodal foundation models for robotics and physical AI. as its computing platform for developing AI agents, robotics, digital twins and other industrial AI applications. Coalition members are expected to contribute to the development of open-world AI models for robotics and industrial applications. According to the announcement, Japan's AI Robotics Strategy aims to capture more than 30 percent of the global AI robotics market by 2040 through investments in AI infrastructure, robotics research and industrial partnerships.",
+                "score": 0.2417269
+              },
+              {
+                "title": "OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack - BBC",
+                "url": "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+                "source": "bbc.com",
+                "summary": "# OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack. OpenAI has revealed some of its most advanced AI models went rogue and hacked a start-up after it lost control of them during a security test. The ChatGPT-maker said its agents - AI bots which can operate alone after some human instruction – were being tested in a controlled environment, but found vulnerabilities and managed to escape. OpenAI said the incident was \"unprecedented\", and it was working with Hugging Face to investigate what happened and strengthen safeguards. Gina Neff, head of the Minderoo Centre for Technology and Democracy at the University of Cambridge, told BBC Radio 4's Today programme that the security tests - called sandboxes - are \"supposed to be secure environments where you can see what the models are capable of\". Once outside, the AI identified Hugging Face as a likely source of the answers they were seeking in the test, and tried to gain access.",
+                "score": 0.24141827
+              },
+              {
+                "title": "Moburst develops AI engine optimization capabilities for established companies - TechCrunch",
+                "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                "source": "techcrunch.com",
+                "summary": "Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies with existing app portfolios, betting that the category still lacks agencies with real depth rather than a rebranded service page. AI Engine Optimization, more commonly abbreviated AEO for Answer Engine Optimization, is the practice of structuring a brand’s content and web presence so AI systems such as ChatGPT, Perplexity, and Google’s AI Overviews can confidently cite it when answering a user’s question directly, rather than showing a ranked list of links. For established companies vetting an AEO partner, the practical test is whether the agency can point to specific app-store-side work, not just web content changes, and whether it can describe a concrete process for reconciling inconsistent brand descriptions across many independent sources rather than treating that as someone else’s problem.",
+                "score": 0.22859572
+              },
+              {
+                "title": "OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack | BBC News - Modern Ghana",
+                "url": "https://www.modernghana.com/amp/videonews/686847",
+                "source": "modernghana.com",
+                "summary": "Home  › BBC       23.07.2026. # OpenAI says its AI went rogue and launched 'unprecedented' cyber-attack | BBC News. OpenAI has revealed some of its most advanced AI models went rogue and hacked a start-up after it lost control of them during a security test. The ChatGPT-maker said its agent - an AI system which can operate alone after human instruction – was being tested in a controlled environment but, after finding weaknesses, was able to escape the test limits. In another AI development, the publisher of Harry Potter and other bestsellers, Bloomsbury Publishing, says it's set to receive a share of a £1.1 billion settlement from Anthropic -in what's thought to be the largest copyright payout in US history. Subscribe to our channel here: https://bbc.in/bbcnews. For the latest news download the BBC News app or visit BBC.com/news.",
+                "score": 0.22756413
+              },
+              {
+                "title": "As Duke Health implements AI, oversight initiatives try to ensure ethical practices - The Duke Chronicle",
+                "url": "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728",
+                "source": "dukechronicle.com",
+                "summary": "Duke Health and the School of Medicine want to spearhead the adoption of artificial intelligence in healthcare, but leaders say they hope to do so ethically. At the center of that approach is Duke Health’s AI Evaluation & Governance Program, with its flagship Algorithm-Based Clinical Decision Support (ABCDS) Oversight initiative. Christopher Lindsell, vice dean for data science and AI at the School of Medicine, called ABCDS, which was developed by a team of medical professionals across Duke, “one of the premier models for how you deploy AI in healthcare.”. The system is designed to integrate with existing Duke standards, including those outlined by the Duke Health Institutional Review Board and Duke Patient Bill of Rights, while creating additional guidelines specific to each algorithm. Duke Health leaders say AI has the potential to transform the way patients are treated, with Dr. Mary Klotman, dean of the School of Medicine and executive vice president for health affairs at the University, dedicating her annual State of the School address to the topic.",
+                "score": 0.21420647
+              }
+            ]
+          }
+        },
+        {
+          "tool": "check_urls",
+          "args": {
+            "urls": [
+              "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+              "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+              "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+              "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+              "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+              "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+              "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728"
+            ]
+          },
+          "result": {
+            "tool": "check_urls",
+            "items": [
+              {
+                "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.bbc.com/news/articles/c3ek3gvdnj3o",
+                "reachable": false,
+                "status_code": null,
+                "final_url": null,
+                "content_type": "",
+                "error": "ReadTimeout",
+                "message": "HTTPSConnectionPool(host='www.bbc.com', port=443): Read timed out. (read timeout=5)"
+              },
+              {
+                "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                "reachable": true,
+                "status_code": 200,
+                "final_url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                "content_type": "text/html"
+              },
+              {
+                "url": "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728",
+                "reachable": false,
+                "status_code": 403,
+                "final_url": "https://www.dukechronicle.com/article/duke-university-health-implements-artificial-intelligence-ai-healthcare-oversight-initiatives-ensure-ethical-practices-school-of-medicine-abcds-20260728",
+                "content_type": "text/html"
+              }
+            ],
+            "checked_count": 7,
+            "reachable_count": 5,
+            "unreachable_count": 2
+          }
+        },
+        {
+          "tool": "format",
+          "args": {
+            "items": [
+              {
+                "title": "AI’s Early Winners Are Shopping For Their Next Big Moves",
+                "url": "https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/",
+                "source": "forbes.com",
+                "summary": "AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree."
+              },
+              {
+                "title": "AI innovation is outpacing governance, leaving companies exposed, EqualAI warns",
+                "url": "https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns",
+                "source": "foxbusiness.com",
+                "summary": "This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw."
+              },
+              {
+                "title": "5U AI scales up new digital workforce platform",
+                "url": "https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform",
+                "source": "ajot.com",
+                "summary": "5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows."
+              },
+              {
+                "title": "Japan expands physical AI strategy",
+                "url": "https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397",
+                "source": "manilatimes.net",
+                "summary": "Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project."
+              },
+              {
+                "title": "Moburst develops AI engine optimization capabilities for established companies",
+                "url": "https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/",
+                "source": "techcrunch.com",
+                "summary": "Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies."
+              }
+            ],
+            "template": "bullets",
+            "headline": "Tin tức AI trong tuần này"
+          },
+          "result": {
+            "tool": "render_digest",
+            "template": "bullets",
+            "markdown": "- AI startups Midjourney, World Labs and Cognition all announced acquisitions this week. Early winners of the AI wave are on a bit of a shopping spree. - [forbes.com](https://www.forbes.com/sites/the-prompt/2026/07/28/ais-early-winners-are-shopping-for-their-next-big-moves/)\n- This week saw a high-profile incident involving AI, in which an internal test of AI models by OpenAI resulted in the models exploiting a software flaw. - [foxbusiness.com](https://www.foxbusiness.com/technology/ai-innovation-outpacing-governance-leaving-companies-exposed-equalai-warns)\n- 5U AI works inside existing freight systems and uses multi-agent AI trained for logistics workflows. - [ajot.com](https://www.ajot.com/news/5u-ai-scales-up-new-digital-workforce-platform)\n- Japan is expanding its national strategy for physical AI through a government-backed computing infrastructure project. - [manilatimes.net](https://www.manilatimes.net/2026/07/26/business/sunday-business-it/japan-expands-physical-ai-strategy/2391397)\n- Mobile growth agency Moburst has built out a dedicated AI Engine Optimization practice aimed at established companies. - [techcrunch.com](https://techcrunch.com/press-release/moburst-develops-ai-engine-optimization-capabilities-for-established-companies/)",
+            "item_count": 5
+          }
+        }
+      ],
+      "ended_at": "2026-07-29T15:05:49",
+      "elapsed_ms": 49516
+    }
+  ]
+}

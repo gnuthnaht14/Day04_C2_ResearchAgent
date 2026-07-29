@@ -1,0 +1,30 @@
+{
+  "transcript_id": "v2_openai_ui_20260729T150239020288_b92f9013029a",
+  "session_id": "b92f9013029a",
+  "version": "v2",
+  "artifact_version": "v2+p2ae81376a47d+t6400ec778743",
+  "prompt_hash": "2ae81376a47d6ff3c98a34ddeacd590f8970c37b87e976482aec473ebbb58626",
+  "tools_hash": "6400ec77874387b81777aad57126034395ab723cc3611202671d4397061f7f26",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "system_prompt": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\system_prompt.md",
+  "tools": "D:\\workSpace\\VinAI\\Day04_2A202601977_NhuTrongThanh\\starter_v0\\artifacts\\tools.yaml",
+  "history_window": 5,
+  "max_tool_rounds": 4,
+  "created_at": "2026-07-29T15:02:39",
+  "updated_at": "2026-07-29T15:02:41",
+  "turns": [
+    {
+      "turn_index": 1,
+      "started_at": "2026-07-29T15:02:39",
+      "user": "tìm cho tôi tất cả bài báo về AI trong tuần này",
+      "status": "provider_error",
+      "assistant_text": "",
+      "rounds": [],
+      "tool_events": [],
+      "error": "RuntimeError: Missing API key env var: OPENAI_API_KEY",
+      "ended_at": "2026-07-29T15:02:41",
+      "elapsed_ms": 2691
+    }
+  ]
+}
